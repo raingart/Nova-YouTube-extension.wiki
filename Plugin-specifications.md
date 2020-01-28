@@ -6,7 +6,7 @@ Warning information may be outdated and may differ from the current version
 ### The default tab on the channel page
 By default, the "Home" tab is uninformative and useless. The specified tab will be active when opening pages whether users of the channel.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/set-default-channel-tab" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/set-default-channel-tab" width="640">
 
 **System Load**: Minimum
 ***
@@ -15,7 +15,7 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 ### Stop channel trailer
 Stops playing the channel trailer in the "Home" tab
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/disable-channel-trailer.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/disable-channel-trailer.png" width="640">
 
 The trailer will play if you switch back from another tab to the "Home" tab
 **System Load**: Minimum
@@ -24,7 +24,7 @@ The trailer will play if you switch back from another tab to the "Home" tab
 ### Hide navigation panel
 Hides the navigation bar on the left on the pages where it is open
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/collapse-navigation-panel.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/collapse-navigation-panel.png" width="640">
 
 **System Load**: Minimum
 ***
@@ -32,7 +32,7 @@ Hides the navigation bar on the left on the pages where it is open
 ### Dark theme
 Tells you to use a dark theme when you upload YouTube
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/dark-theme.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/dark-theme.png" width="640">
 
 After clearing cookies, initializing the page may require reloading it.
 
@@ -42,7 +42,7 @@ After clearing cookies, initializing the page may require reloading it.
 ### Normalize video title
 Normalize CAPITAL multiple words in the video title.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/normalize-video-title.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/normalize-video-title.png" width="640">
 
 **Known bug**: sometimes after normalization, the first words in a sentence will be small.
 
@@ -52,7 +52,7 @@ Normalize CAPITAL multiple words in the video title.
 ### Rating Preview for Youtube
 Shows the video rating on the page if there is a link with a menu on it
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/global-rating-bars.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/global-rating-bars.png" width="640">
 
 **Known bug**: sometimes after normalization, the first words in a sentence will be small.
 
@@ -64,7 +64,7 @@ Correct work may require a personal "YouTube API key"
 ### Scroll to top button
 Shows the scroll button to the top of the page when lowering it
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/scroll-to-top.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/scroll-to-top.png" width="640">
 
 **Known bug**: Sometimes two rating indicators will be added for certain thumbnails. So far, a fix has failed.
 
@@ -76,7 +76,7 @@ Shows the scroll button to the top of the page when lowering it
 ### Clear video thumbnails
 Replaces the clickbait preview specified by the author for one of the images inside the video
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/thumbnail-clear.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/thumbnail-clear.png" width="640">
 
 **Known bug**: When scrolling, a lag with a delay in updating thumbnails is possible.
 
@@ -113,7 +113,7 @@ Pauses video when launching tab. Video buffering and downloading will continue.
 ### Pin player while scrolling
 Fixes the video player in focus while scrolling the page.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/fixed-player-scroll.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/fixed-player-scroll.png" width="640">
 
 **Known bug**: Sometimes when the page scrolls back up, the size of the player may not correspond to the initial one.
 **System Load**: Minimum
@@ -160,7 +160,7 @@ Removes the comment block from the video page. Returning comments is not possibl
 ### Show channel videos count
 Displays the number of all uploaded videos by the channel
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/show-channel-video-count.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/show-channel-video-count.png" width="640">
 
 **System Load**: Average
 
@@ -170,7 +170,7 @@ Correct work may require a personal "YouTube API key"
 ### Expands video description
 Opens a full text video description
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/expand-description-video.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/expand-description-video.png" width="640">
 
 **System Load**: Minimum
 ***
@@ -178,7 +178,7 @@ Opens a full text video description
 ### Show video age
 Shows how long the video was published
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/images/show-video-age.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/raw/gh-pages/wiki_images/show-video-age.png" width="640">
 
 **System Load**: Average
 
