@@ -64,12 +64,6 @@ Correct work may require a personal "YouTube API key"
 ### Scroll to top button
 Shows the scroll button to the top of the page when lowering it
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/scroll-to-top.png" width="640">
-
-**Known bug**: Sometimes two rating indicators will be added for certain thumbnails. So far, a fix has failed.
-
-**Known bug**: Sometimes the video rating may not correspond to the present. this is because YouTube can randomly swap thumbnail blocks.
-
 **System Load**: Minimum
 ***
 ###### [thumbnail-clear]
