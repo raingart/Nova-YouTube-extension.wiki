@@ -107,7 +107,7 @@ Pauses video when launching tab. Video buffering and downloading will continue.
 ### Pin player while scrolling
 Fixes the video player in focus while scrolling the page.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png" width="740">
 
 **Known bug**: Sometimes when the page scrolls back up, the size of the player may not correspond to the initial one.
 **System Load**: Minimum
@@ -164,7 +164,7 @@ Correct work may require a personal "YouTube API key"
 ### Expands video description
 Opens a full text video description
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/expand-description-video.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/expand-description-video.png" width="350">
 
 **System Load**: Minimum
 ***
