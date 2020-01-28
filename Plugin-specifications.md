@@ -54,8 +54,6 @@ Shows the video rating on the page if there is a link with a menu on it
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/global-rating-bars.png" width="640">
 
-**Known bug**: sometimes after normalization, the first words in a sentence will be small.
-
 **System Load**: High
 
 Correct work may require a personal "YouTube API key"
