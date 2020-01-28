@@ -15,7 +15,7 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 ### Stop channel trailer
 Stops playing the channel trailer in the "Home" tab
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-channel-trailer.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-channel-trailer.png" width="400">
 
 The trailer will play if you switch back from another tab to the "Home" tab
 **System Load**: Minimum
@@ -24,7 +24,7 @@ The trailer will play if you switch back from another tab to the "Home" tab
 ### Hide navigation panel
 Hides the navigation bar on the left on the pages where it is open
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/collapse-navigation-panel.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/collapse-navigation-panel.png" height="500">
 
 **System Load**: Minimum
 ***
@@ -32,7 +32,7 @@ Hides the navigation bar on the left on the pages where it is open
 ### Dark theme
 Tells you to use a dark theme when you upload YouTube
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/dark-theme.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/dark-theme.png">
 
 After clearing cookies, initializing the page may require reloading it.
 
