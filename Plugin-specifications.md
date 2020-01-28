@@ -174,16 +174,6 @@ Opens a full text video description
 
 **System Load**: Minimum
 ***
-###### [show-video-age]
-### Show video age
-Shows how long the video was published
-
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-video-age.png" width="640">
-
-**System Load**: Average
-
-Correct work may require a personal "YouTube API key"
-***
 ## sidebar section
 ###### [collapse-livechat]
 ### Hide livechat
