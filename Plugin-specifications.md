@@ -50,7 +50,7 @@ Normalize CAPITAL multiple words in the video title.
 ***
 ###### [global-rating-bars]
 ### Rating Preview for Youtube
-Shows the video rating on the page if there is a link with a menu on it
+Shows the video rating on the page.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/global-rating-bars.png" width="640">
 
@@ -69,8 +69,6 @@ Shows the scroll button to the top of the page when lowering it
 Replaces the clickbait preview specified by the author for one of the images inside the video
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/thumbnail-clear.png" width="640">
-
-**Known bug**: When scrolling, a lag with a delay in updating thumbnails is possible.
 
 **System Load**: High
 ***
