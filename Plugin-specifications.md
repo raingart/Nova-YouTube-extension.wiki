@@ -28,16 +28,6 @@ Hides the navigation bar on the left on the pages where it is open
 
 **System Load**: Minimum
 ***
-###### [dark-theme]
-### Dark theme
-Tells you to use a dark theme when you upload YouTube
-
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/dark-theme.png">
-
-After clearing cookies, initializing the page may require reloading it.
-
-**System Load**: Minimum
-***
 ###### [normalize-video-title]
 ### Normalize video title
 Normalize CAPITAL multiple words in the video title.
