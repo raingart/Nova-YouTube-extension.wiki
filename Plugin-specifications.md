@@ -1,5 +1,6 @@
 This page contains a detailed description of the plugins available in the "New Horizons for YouTube™" extension.
-Warning information may be outdated and may differ from the current version
+
+**Attention** information may be outdated and may differ from the current version.
 
 ## other section
 ###### [set-default-channel-tab]
@@ -18,6 +19,7 @@ Stops playing the channel trailer in the "Home" tab
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-channel-trailer.png" width="400">
 
 The trailer will play if you switch back from another tab to the "Home" tab
+
 **System Load**: Minimum
 ***
 ###### [collapse-navigation-panel]
@@ -46,26 +48,39 @@ Shows the video rating on the page.
 
 **System Load**: High
 
-Correct work may require a personal "YouTube API key"
+_**Correct work may require a personal "YouTube API key"**_
 ***
 ###### [scroll-to-top]
 ### Scroll to top button
-Shows the scroll button to the top of the page when lowering it
+Shows the scroll button to the top of the page when lowering it.
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/scroll-to-top.png" width="640">
 
 **System Load**: Minimum
 ***
 ###### [thumbnail-clear]
 ### Clear video thumbnails
-Replaces the clickbait preview specified by the author for one of the images inside the video
+Replaces the clickbait preview specified by the author for one of the images inside the video.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/thumbnail-clear.png" width="640">
 
 **System Load**: High
 ***
-## player section
+## PLAYER SECTION
 ###### [hide-annotations]
 ### Hide annotations/cards
 Replaces some elements inside the video player.
+
+**System Load**: Minimum
+
+***
+###### [ad-skip-button]
+### Auto click on ad skip button
+
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png" width="740">
+
+Automatically clicks on the ad skip button to replay for immediate video playback.
 
 **System Load**: Minimum
 ***
@@ -73,13 +88,13 @@ Replaces some elements inside the video player.
 ### Player hotkeys always active
 When pressed on the keyboard, it switches focus from all elements (except text input) to the player itself. Simplifying the use of player hot keys.
 
-**Known bug**: In the Window version of the browser, the operation of hot keys sometimes does not work. This is all about sharing focus from the browser tab bar and html of the tab tab.
+**Known bug**: In the Window version of the browser, the operation of hot keys sometimes does not work. This is because of the sharing of focus as a browser tab bar and site container area.
 
 **System Load**: Minimum
 ***
 ###### [pause-background-tab]
 ### Pauses playing videos in other tabs. Works in other browser instances too.
-Stops playing video in background tabs when playing in the current tab. Allows you to play only one instance of the video
+Stops playing video in background tabs when playing in the current tab. Allows you to play only one instance of the video.
 
 **System Load**: Minimum
 ***
@@ -96,6 +111,7 @@ Fixes the video player in focus while scrolling the page.
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png" width="740">
 
 **Known bug**: Sometimes when the page scrolls back up, the size of the player may not correspond to the initial one.
+
 **System Load**: Minimum
 ***
 ###### [video-quality]
@@ -144,7 +160,7 @@ Displays the number of all uploaded videos by the channel
 
 **System Load**: Average
 
-Correct work may require a personal "YouTube API key"
+_**Correct work may require a personal "YouTube API key"**_
 ***
 ###### [expand-description-video]
 ### Expands video description
