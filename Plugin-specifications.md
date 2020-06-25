@@ -166,7 +166,7 @@ _**Correct work may require a personal "YouTube API key"**_
 ### Expands video description
 Opens a full text video description
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/expand-description-video.png" width="350">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/expand-description-video.png">
 
 **System Load**: Minimum
 ***
