@@ -78,7 +78,7 @@ Replaces some elements inside the video player.
 ### Auto click on ad skip button
 
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png">
 
 Automatically clicks on the ad skip button to replay for immediate video playback.
 
