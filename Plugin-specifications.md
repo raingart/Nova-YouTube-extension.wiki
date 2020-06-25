@@ -156,7 +156,7 @@ Removes the comment block from the video page. Returning comments is not possibl
 ### Show channel videos count
 Displays the number of all uploaded videos by the channel
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-channel-video-count.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-channel-video-count.png">
 
 **System Load**: Average
 
