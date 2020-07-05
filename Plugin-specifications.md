@@ -110,8 +110,6 @@ Fixes the video player in focus while scrolling the page.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png" width="740">
 
-**Known bug**: Sometimes when the page scrolls back up, the size of the player may not correspond to the initial one.
-
 **System Load**: Minimum
 ***
 ###### [video-quality]
