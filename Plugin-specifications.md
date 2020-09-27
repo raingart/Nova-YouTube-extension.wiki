@@ -22,14 +22,6 @@ The trailer will play if you switch back from another tab to the "Home" tab
 
 **System Load**: Minimum
 ***
-###### [collapse-navigation-panel]
-### Hide navigation panel
-Hides the navigation bar on the left on the pages where it is open
-
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/collapse-navigation-panel.png" height="500">
-
-**System Load**: Minimum
-***
 ###### [normalize-video-title]
 ### Normalize video title
 Normalize CAPITAL multiple words in the video title.
@@ -67,23 +59,6 @@ Replaces the clickbait preview specified by the author for one of the images ins
 **System Load**: High
 ***
 ## PLAYER SECTION
-###### [hide-annotations]
-### Hide annotations/cards
-Replaces some elements inside the video player.
-
-**System Load**: Minimum
-
-***
-###### [ad-skip-button]
-### Auto click on ad skip button
-
-
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png">
-
-Automatically clicks on the ad skip button to replay for immediate video playback.
-
-**System Load**: Minimum
-***
 ###### [player-focused-onkeydown]
 ### Player hotkeys always active
 When pressed on the keyboard, it switches focus from all elements (except text input) to the player itself. Simplifying the use of player hot keys.
