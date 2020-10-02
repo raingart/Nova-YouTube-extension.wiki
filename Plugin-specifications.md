@@ -16,7 +16,7 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 ### Stop channel trailer
 Stops playing the channel trailer in the "Home" tab
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-channel-trailer.png" width="400">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-channel-trailer.png" width="450">
 
 The trailer will play if you switch back from another tab to the "Home" tab
 
@@ -26,7 +26,7 @@ The trailer will play if you switch back from another tab to the "Home" tab
 ### Normalize video title
 Normalize CAPITAL multiple words in the video title.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/normalize-video-title.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/normalize-video-title.png" width="740">
 
 **Known bug**: sometimes after normalization, the first words in a sentence will be small.
 
