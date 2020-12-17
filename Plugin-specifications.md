@@ -12,16 +12,6 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 **System Load**: Minimum
 ***
 
-###### [disable-channel-trailer]
-### Stop channel trailer
-Stops playing the channel trailer in the "Home" tab
-
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-channel-trailer.png" width="450">
-
-The trailer will play if you switch back from another tab to the "Home" tab
-
-**System Load**: Minimum
-***
 ###### [normalize-video-title]
 ### Normalize video title
 Normalize CAPITAL multiple words in the video title.
@@ -70,14 +60,6 @@ When pressed on the keyboard, it switches focus from all elements (except text i
 ###### [pause-background-tab]
 ### Pauses playing videos in other tabs. Works in other browser instances too.
 Stops playing video in background tabs when playing in the current tab. Allows you to play only one instance of the video.
-
-**System Load**: Minimum
-***
-###### [pause-autoplay]
-### Video autopause
-Pauses video when launching tab. Video buffering and downloading will continue.
-
-**System Load**: Minimum
 ***
 ###### [fixed-player-scroll]
 ### Pin player while scrolling
@@ -85,11 +67,15 @@ Fixes the video player in focus while scrolling the page.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png" width="740">
 
+**Known bug**: The proportions of the pinned thumbnail are not correct. And vertical offset.
+
 **System Load**: Minimum
 ***
 ###### [video-quality]
 ### Video quality
 When you start the tab sets the quality of the video being played. In iframe works on a different principle than on YouTube pages.
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/video-quality.png">
 
 **System Load**: Minimum
 ***
@@ -97,11 +83,15 @@ When you start the tab sets the quality of the video being played. In iframe wor
 ### Video playback speed with mousewheel
 Change the speed of video playback with the mouse mouse + keyboard key.
 
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/video-speed-wheel.png" width="740">
+
 **System Load**: Minimum
 ***
 ###### [theater-mode]
 ### Theater Mode
 Switches the video player to the width of the screen.
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/theater-mode.png">
 
 **System Load**: Minimum
 ***
@@ -115,25 +105,32 @@ When clicking on a combination of hot keys, skip the time moment in seconds. For
 ### Mouse wheel volume control
 Allows you to change the volume of the video with the mouse. It works only when the mouse is in the area of ​​the player.
 
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/volume-wheel.png" width="740">
+
 **System Load**: Minimum
 ***
 ## comments section
 ###### [disable-comments]
 ### Disable comments
-Removes the comment block from the video page. Returning comments is not possible until reload page.
+Removes the comment block from the video page.
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-comments.png" width="740">
 
 **System Load**: Minimum
 
 ## details section
 ###### [show-channel-video-count]
-### Show channel videos count
-Displays the number of all uploaded videos by the channel
+### Show channel video count
+Displays the number of all uploaded videos by the channel.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-channel-video-count.png">
 
-**System Load**: Average
-
 _**Correct work may require a personal "YouTube API key"**_
+
+**Known bug**: Wrong order. First videos count.
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-channel-video-count_wrong_order.png">
+
+**System Load**: Average
 ***
 ###### [expand-description-video]
 ### Expands video description
@@ -146,6 +143,6 @@ Opens a full text video description
 ## sidebar section
 ###### [collapse-livechat]
 ### Hide livechat
-Removes the livechat block from the video page.
+Collapse or removes the livechat block from the video page.
 
 **System Load**: Minimum
