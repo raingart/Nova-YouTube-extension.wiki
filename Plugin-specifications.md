@@ -53,7 +53,7 @@ Replaces the clickbait preview specified by the author for one of the images ins
 ### Auto click on skip ad button
 Automatically clicks on the "Skip ad" button in the player.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png">
 
 **System Load**: Minimum
 ***
