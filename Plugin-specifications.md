@@ -12,9 +12,9 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 **System Load**: Minimum
 ***
 
-###### [normalize-video-title]
-### Normalize video title
-Normalize CAPITAL multiple words in the video title.
+###### [normalize-videos-title]
+### Normalize videos title
+Normalize CAPITAL multiple words in the videos title.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/normalize-video-title.png" width="740">
 
@@ -24,7 +24,7 @@ Normalize CAPITAL multiple words in the video title.
 ***
 ###### [global-rating-bars]
 ### Rating Preview for Youtube
-Shows the video rating on the page.
+Shows videos rating bar over videos thumbnail
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/global-rating-bars.png" width="640">
 
@@ -41,14 +41,22 @@ Shows the scroll button to the top of the page when lowering it.
 **System Load**: Minimum
 ***
 ###### [thumbnail-clear]
-### Clear video thumbnails
-Replaces the clickbait preview specified by the author for one of the images inside the video.
+### Clear videos thumbnails
+Replaces the clickbait preview specified by the author for one of the images inside the videos.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/thumbnail-clear.png" width="640">
 
 **System Load**: High
 ***
 ## PLAYER SECTION
+###### [ad-skip-button]
+### Auto click on skip ad button
+Automatically clicks on the "Skip ad" button in the player.
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png" width="740">
+
+**System Load**: Minimum
+***
 ###### [player-focused-onkeydown]
 ### Player hotkeys always active
 When pressed on the keyboard, it switches focus from all elements (except text input) to the player itself. Simplifying the use of player hot keys.
@@ -59,7 +67,7 @@ When pressed on the keyboard, it switches focus from all elements (except text i
 ***
 ###### [pause-background-tab]
 ### Pauses playing videos in other tabs. Works in other browser instances too.
-Stops playing video in background tabs when playing in the current tab. Allows you to play only one instance of the video.
+Stops playing videos in background tabs when playing in the current tab. Allows you to play only one instance of the video.
 ***
 ###### [fixed-player-scroll]
 ### Pin player while scrolling
@@ -119,16 +127,16 @@ Removes the comment block from the video page.
 **System Load**: Minimum
 
 ## details section
-###### [show-channel-video-count]
-### Show channel video count
+###### [show-channel-videos-count]
+### Show channel videos count
 Displays the number of all uploaded videos by the channel.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-channel-video-count.png">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-channel-videos-count.png">
 
 _**Correct work may require a personal "YouTube API key"**_
 
 **Known bug**: Wrong order. First videos count.
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-channel-video-count_wrong_order.png">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-channel-videos-count_wrong_order.png">
 
 **System Load**: Average
 ***
