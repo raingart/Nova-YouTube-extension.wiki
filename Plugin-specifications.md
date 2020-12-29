@@ -9,7 +9,6 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/set-default-channel-tab" width="640">
 
-**System Load**: Minimum
 ***
 
 ###### [normalize-videos-title]
@@ -36,7 +35,6 @@ Shows the scroll button to the top of the page when lowering it.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/scroll-to-top.png" width="640">
 
-**System Load**: Minimum
 ***
 ###### [thumbnail-clear]
 ### Clear videos thumbnails
@@ -53,15 +51,13 @@ Automatically clicks on the "Skip ad" button in the player.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png">
 
-**System Load**: Minimum
 ***
 ###### [player-focused-onkeydown]
 ### Player hotkeys always active
 When pressed on the keyboard, it switches focus from all elements (except text input) to the player itself. Simplifying the use of player hot keys.
 
-**Known bug**: In the Window version of the browser, the operation of hot keys sometimes does not work. This is because of the sharing of focus as a browser tab bar and site container area.
+**Known bug**: In the Window OS the operation of hot keys sometimes does not work. This is because of the sharing of focus as a browser tab bar and site container area.
 
-**System Load**: Minimum
 ***
 ###### [pause-background-tab]
 ### Pauses playing videos in other tabs. Works in other browser instances too.
@@ -73,7 +69,6 @@ Fixes the video player in focus while scrolling the page.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png" width="740">
 
-**System Load**: Minimum
 ***
 ###### [video-quality]
 ### Video quality
@@ -81,7 +76,6 @@ When you start the tab sets the quality of the video being played. In iframe wor
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/video-quality.png">
 
-**System Load**: Minimum
 ***
 ###### [video-speed-wheel]
 ### Video playback speed with mousewheel
@@ -89,7 +83,6 @@ Change the speed of video playback with the mouse mouse + keyboard key.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/video-speed-wheel.png" width="740">
 
-**System Load**: Minimum
 ***
 ###### [theater-mode]
 ### Theater Mode
@@ -97,13 +90,11 @@ Switches the video player to the width of the screen.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/theater-mode.png">
 
-**System Load**: Minimum
 ***
 ###### [time-jump]
 ### Time jump
 When clicking on a combination of hot keys, skip the time moment in seconds. For example, an advertising insert.
 
-**System Load**: Minimum
 ***
 ###### [volume-wheel]
 ### Mouse wheel volume control
@@ -111,7 +102,6 @@ Allows you to change the volume of the video with the mouse. It works only when 
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/volume-wheel.png" width="740">
 
-**System Load**: Minimum
 ***
 ## comments section
 ###### [disable-comments]
@@ -119,8 +109,7 @@ Allows you to change the volume of the video with the mouse. It works only when 
 Removes the comment block from the video page.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-comments.png" width="740">
-
-**System Load**: Minimum
+***
 
 ## details section
 ###### [show-channel-videos-count]
@@ -142,11 +131,8 @@ Opens a full text video description
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/expand-description-video.png">
 
-**System Load**: Minimum
 ***
 ## sidebar section
 ###### [collapse-livechat]
 ### Hide livechat
 Collapse or removes the livechat block from the video page.
-
-**System Load**: Minimum
