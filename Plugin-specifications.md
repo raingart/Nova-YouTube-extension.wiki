@@ -7,7 +7,7 @@ This page contains a detailed description of the plugins available in the "New H
 ### The default tab on the channel page
 By default, the "Home" tab is uninformative and useless. The specified tab will be active when opening pages whether users of the channel.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/set-default-channel-tab" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/set-default-channel-tab.png" width="640">
 
 ***
 
