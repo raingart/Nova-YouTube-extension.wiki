@@ -18,8 +18,6 @@ Normalize CAPITAL multiple words in the videos title.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/normalize-video-title.png" width="740">
 
-**Known bug**: sometimes after normalization, the first words in a sentence will be small.
-
 **System Load**: High
 ***
 ###### [global-rating-bars]
@@ -74,8 +72,6 @@ Stops playing videos in background tabs when playing in the current tab. Allows 
 Fixes the video player in focus while scrolling the page.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png" width="740">
-
-**Known bug**: The proportions of the pinned thumbnail are not correct. And vertical offset.
 
 **System Load**: Minimum
 ***
