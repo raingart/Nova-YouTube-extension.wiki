@@ -10,7 +10,13 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/set-default-channel-tab.png" width="640">
 
 ***
+###### [disable-page-sleep]
+### Disable page sleep
+Automatically clicks on "YES" and the message "Video paused" to continue playback.
 
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-page-sleep.png" width="740">
+
+***
 ###### [normalize-videos-title]
 ### Normalize videos title
 Normalize CAPITAL multiple words in the videos title.
@@ -18,6 +24,7 @@ Normalize CAPITAL multiple words in the videos title.
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/normalize-video-title.png" width="740">
 
 **System Load**: High
+
 ***
 ###### [global-rating-bars]
 ### Rating Preview for Youtube
@@ -28,6 +35,7 @@ Shows videos rating bar over videos thumbnail
 **System Load**: High
 
 _**Correct work may require a personal "YouTube API key"**_
+
 ***
 ###### [scroll-to-top]
 ### Scroll to top button
@@ -43,6 +51,7 @@ Replaces the clickbait preview specified by the author for one of the images ins
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/thumbnail-clear.png" width="640">
 
 **System Load**: High
+
 ***
 ## PLAYER SECTION
 ###### [ad-skip-button]
@@ -62,6 +71,7 @@ When pressed on the keyboard, it switches focus from all elements (except text i
 ###### [pause-background-tab]
 ### Pauses playing videos in other tabs. Works in other browser instances too.
 Stops playing videos in background tabs when playing in the current tab. Allows you to play only one instance of the video.
+
 ***
 ###### [fixed-player-scroll]
 ### Pin player while scrolling
@@ -109,8 +119,8 @@ Allows you to change the volume of the video with the mouse. It works only when 
 Removes the comment block from the video page.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-comments.png" width="740">
-***
 
+***
 ## details section
 ###### [show-channel-videos-count]
 ### Show channel videos count
@@ -124,6 +134,7 @@ _**Correct work may require a personal "YouTube API key"**_
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/show-channel-videos-count_wrong_order.png">
 
 **System Load**: Average
+
 ***
 ###### [expand-description-video]
 ### Expands video description
@@ -132,7 +143,25 @@ Opens a full text video description
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/expand-description-video.png">
 
 ***
+###### [disable-redirect-page]
+### Clear links from redirects
+Clear external links from redirects.
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-redirect-page.png">
+
+**System Load**: Average
+
+***
 ## sidebar section
 ###### [collapse-livechat]
 ### Hide livechat
 Collapse or removes the livechat block from the video page.
+
+***
+###### [playlist-duration]
+### Show Playlist Duration
+Summarizes the total time of available videos in the playlist.
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/playlist-duration.png">
+
+**System Load**: Average
