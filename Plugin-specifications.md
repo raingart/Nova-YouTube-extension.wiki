@@ -132,6 +132,13 @@ Removes the comment block from the video page.
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/disable-comments.png" width="740">
 
 ***
+###### [expand-comments]
+### Expand comments
+Auto click to "Read more" on comment. "Expand view reply" - show comments to a comment.
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/expand-comments.png" width="740">
+
+***
 ## details section
 ###### [show-channel-videos-count]
 ### Show channel videos count
