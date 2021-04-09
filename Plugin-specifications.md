@@ -3,11 +3,11 @@ This page contains a detailed description of the plugins available in the "New H
 **Attention** information may be outdated and may differ from the current version.
 
 ## other section
-###### [set-default-channel-tab]
+###### [default-channel-tab]
 ### The default tab on the channel page
 By default, the "Home" tab is uninformative and useless. The specified tab will be active when opening pages whether users of the channel.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/set-default-channel-tab.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/default-channel-tab.png" width="640">
 
 ***
 ###### [disable-page-sleep]
@@ -21,7 +21,7 @@ Automatically clicks on "YES" and the message "Video paused" to continue playbac
 ### Normalize videos title
 Normalize CAPITAL multiple words in the videos title.
 
-<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/normalize-video-title.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/normalize-videos-title.png" width="740">
 
 **System Load**: High
 
@@ -122,6 +122,20 @@ When clicking on a combination of hot keys, skip the time moment in seconds. For
 Allows you to change the volume of the video with the mouse. It works only when the mouse is in the area of ​​the player.
 
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/volume-wheel.png" width="740">
+
+***
+###### [fly-video-progress-bar]
+### Fly player progress bar
+Shows a miniature player progress bar when hidden by default
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/remaining-time.png">
+
+***
+###### [remaining-time]
+### Remaining Time
+Show the remaining time inside the player.
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/remaining-time.png">
 
 ***
 ## comments section
