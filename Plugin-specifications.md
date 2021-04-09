@@ -14,7 +14,7 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 ### Disable page sleep
 Automatically clicks on "YES" and the message "Video paused" to continue playback.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-page-sleep.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-page-sleep.png">
 
 ***
 ###### [normalize-videos-title]
@@ -77,7 +77,7 @@ Stops playing videos in background tabs when playing in the current tab. Allows 
 ### Pin player while scrolling
 Fixes the video player in focus while scrolling the page.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png">
 
 ***
 ###### [video-quality]
@@ -92,6 +92,7 @@ When you start the tab sets the quality of the video being played. In iframe wor
 Change the speed of video playback with the mouse mouse + keyboard key.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-speed-wheel.png" width="740">
+**Known bug**: If "Default speedup" is not a multiple of "Step"(Rate), then the speed change at the moment of initialization, the speed is equal to the minimum (x0.25)
 
 ***
 ###### [player-indicator]
@@ -128,7 +129,7 @@ Allows you to change the volume of the video with the mouse. It works only when 
 ### Fly player progress bar
 Shows a miniature player progress bar when hidden by default
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/remaining-time.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fly-video-progress-bar.png">
 
 ***
 ###### [remaining-time]
