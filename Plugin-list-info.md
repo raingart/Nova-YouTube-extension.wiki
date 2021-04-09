@@ -94,6 +94,17 @@ Change the speed of video playback with the mouse mouse + keyboard key.
 <img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/video-speed-wheel.png" width="740">
 
 ***
+###### [player-indicator]
+### Replace default indicator (bezel)
+
+<img src="https://raw.githubusercontent.com/raingart/New-Horizons-for-YouTube-extension/gh-pages/wiki_images/player-indicator.png">
+
+***
+###### [pause-autoplay]
+### Video autopause
+Disables autoplay
+
+***
 ###### [theater-mode]
 ### Theater Mode
 Switches the video player to the width of the screen.
