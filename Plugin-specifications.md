@@ -1,4 +1,4 @@
-This page contains a detailed description of the plugins available in the "New Horizons for YouTube™" extension.
+This page contains a description of the plugins available in the "Nova YouTube™" extension.
 
 **Attention** information may be outdated and may differ from the current version.
 
