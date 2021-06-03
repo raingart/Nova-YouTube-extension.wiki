@@ -48,7 +48,6 @@ Shows the scroll button to the top of the page when lowering it.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/scroll-to-top.png" width="740">
 
-
 ***
 ###### [thumbnail-clear]
 ### Clear videos thumbnails
