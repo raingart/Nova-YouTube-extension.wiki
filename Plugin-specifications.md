@@ -109,7 +109,7 @@ Change the speed of video playback with the mouse mouse + keyboard key.
 ###### [player-indicator]
 ### Replace default indicator (bezel)
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-indicator.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-indicator.png" width="740">
 
 ***
 ###### [pause-autoplay]
@@ -140,7 +140,7 @@ Allows you to change the volume of the video with the mouse. It works only when 
 ### Fly player progress bar
 Shows a miniature player progress bar when hidden by default
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fly-video-progress-bar.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fly-video-progress-bar.png">
 
 ***
 ###### [remaining-time]
