@@ -14,7 +14,7 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 ### Disable page sleep
 Automatically clicks on "YES" the message "Video paused". To continue playback.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-page-sleep.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-page-sleep.png" width="400">
 
 ***
 ###### [normalize-videos-title]
@@ -140,7 +140,7 @@ Allows you to change the volume of the video with the mouse. It works only when 
 ### Fly player progress bar
 Shows a miniature player progress bar when hidden by default
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fly-video-progress-bar.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fly-video-progress-bar.png" width="740">
 
 ***
 ###### [remaining-time]
