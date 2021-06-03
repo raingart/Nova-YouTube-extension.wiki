@@ -37,7 +37,7 @@ Shows videos rating bar over videos thumbnail
 
 **System Load**: High
 
-**Known bug**: Possible crashes when shuffling by Youtube videos. When the rating is displayed to other video
+**Known bug**: when shuffling by Youtube videos the rating is displayed to other video
 
 _**Correct work may require a personal "YouTube API key"**_
 
