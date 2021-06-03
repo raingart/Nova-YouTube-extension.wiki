@@ -5,21 +5,24 @@ This page contains a description of the plugins available in the "Nova YouTubeâ„
 ## other section
 ###### [default-channel-tab]
 ### The default tab on the channel page
-By default, the "Home" tab is uninformative and useless. The specified tab will be active when opening pages whether users of the channel.
+By default, the "Home" tab is uninformative and useless. The specified tab will be active when opening users or channel pages.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/default-channel-tab.png" width="640">
 
 ***
 ###### [disable-page-sleep]
 ### Disable page sleep
-Automatically clicks on "YES" and the message "Video paused" to continue playback.
+Automatically clicks on "YES" the message "Video paused". To continue playback.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-page-sleep.png">
 
 ***
 ###### [normalize-videos-title]
 ### Normalize videos title
-Normalize CAPITAL multiple words in the videos title.
+Many channels abuse CAPITAL lettersin the videos title.
+There are two ways to normalize.
+1. Via CSS a very fast and easy way. _But it is global (Affects all title). And for example, the abbreviations of the "CPU, GPU" will turn into "Cpu, gpu", which is incorrect._
+2. Parse through regex (regular expression) To skip titile if it uses more than a few words. _This method creates a high load and can slow down the page. But most importantly, sometimes it leads to the fact that after by Youtube shuffle the results of the issuance, the old titles may remain with other videos._
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/normalize-videos-title.png" width="740">
 
@@ -33,6 +36,8 @@ Shows videos rating bar over videos thumbnail
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/global-rating-bars.png" width="640">
 
 **System Load**: High
+
+**Known bug**: Possible crashes when shuffling by Youtube videos. When the rating is displayed to other video
 
 _**Correct work may require a personal "YouTube API key"**_
 
@@ -61,6 +66,8 @@ Automatically clicks on the "Skip ad" button in the player.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png">
 
+**Known bug**: Sometimes the button is blocked by Youtube so quickly that the plugin fails to click on it and it is not possible to run the advertisement.
+
 ***
 ###### [player-focused-onkeydown]
 ### Player hotkeys always active
@@ -70,8 +77,8 @@ When pressed on the keyboard, it switches focus from all elements (except text i
 
 ***
 ###### [pause-background-tab]
-### Pauses playing videos in other tabs. Works in other browser instances too.
-Stops playing videos in background tabs when playing in the current tab. Allows you to play only one instance of the video.
+### Pauses playing videos in other tabs. 
+Stops playing videos in background tabs when playing in the current tab. Allows you to play only one instance of the video. Works in other browser instances too, Except Incognoio Mode.
 
 ***
 ###### [fixed-player-scroll]
@@ -79,6 +86,9 @@ Stops playing videos in background tabs when playing in the current tab. Allows 
 Fixes the video player in focus while scrolling the page.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png">
+
+**Known bug**: Progressbar may not match in docked mode.
+**Known bug**: After returning to the place of the player, its shiran may not be updated
 
 ***
 ###### [video-quality]
@@ -93,6 +103,7 @@ When you start the tab sets the quality of the video being played. In iframe wor
 Change the speed of video playback with the mouse mouse + keyboard key.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-speed-wheel.png" width="740">
+
 **Known bug**: If "Default speedup" is not a multiple of "Step"(Rate), then the speed change at the moment of initialization, the speed is equal to the minimum (x0.25)
 
 ***
