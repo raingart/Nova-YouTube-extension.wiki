@@ -73,6 +73,7 @@ Replaces the clickbait preview specified by the author for one of the images ins
 ###### [mark-watched]
 ### Mark watched
 Marks the watched thumbnail. 
+
 **Requires** turn on [YouTube History](https://myactivity.google.com/activitycontrols/youtube)
 
 ***
