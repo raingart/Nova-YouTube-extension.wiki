@@ -2,6 +2,18 @@ This page contains a description of the plugins available in the "Nova YouTubeâ„
 
 **Attention** information may be outdated and may differ from the current version.
 
+## header section
+###### [header-short]
+### Short Header
+Makes the header bar compact.
+
+***
+## header section
+###### [header-unpin]
+### unPin Header
+Header scrolls with the page. Useful for smaller screens.
+
+***
 ## other section
 ###### [default-channel-tab]
 ### The default tab on the channel page
@@ -163,6 +175,11 @@ Removes the comment block from the video page.
 Auto click to "Read more" on comment. "Expand view reply" - show comments to a comment.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/expand-comments.png" width="740">
+
+***
+###### [square-avatars]
+### Square avatars
+Replaces round avatars with square ones
 
 ***
 ## details section
