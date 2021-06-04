@@ -70,6 +70,12 @@ Replaces the clickbait preview specified by the author for one of the images ins
 **System Load**: High
 
 ***
+###### [mark-watched]
+### Mark watched
+Marks the watched thumbnail. 
+**Requires** turn on [YouTube History](https://myactivity.google.com/activitycontrols/youtube)
+
+***
 ## PLAYER SECTION
 ###### [ad-skip-button]
 ### Auto click on skip ad button
