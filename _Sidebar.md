@@ -1,7 +1,6 @@
 **header section**
 
 [Short Header](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#header-short)
-
 [unPin Header](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#header-unpin)
 
 **other section**
