@@ -2,19 +2,18 @@ This page contains a description of the plugins available in the "Nova YouTubeâ„
 
 **Attention** information may be outdated and may differ from the current version.
 
-## header section
+## HEADER SECTION
 ###### [header-short]
 ### Short Header
 Makes the header bar compact.
 
 ***
-## header section
 ###### [header-unpin]
 ### unPin Header
 Header scrolls with the page. Useful for smaller screens.
 
 ***
-## other section
+## OTHER SECTION
 ###### [default-channel-tab]
 ### The default tab on the channel page
 By default, the "Home" tab is uninformative and useless. The specified tab will be active when opening users or channel pages.
@@ -169,7 +168,7 @@ Show the remaining time inside the player.
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/remaining-time.png">
 
 ***
-## comments section
+## COMMENTS SECTION
 ###### [disable-comments]
 ### Disable comments
 Removes the comment block from the video page.
@@ -189,7 +188,7 @@ Auto click to "Read more" on comment. "Expand view reply" - show comments to a c
 Replaces round avatars with square ones
 
 ***
-## details section
+## DETAILS SECTION
 ###### [show-channel-videos-count]
 ### Show channel videos count
 Displays the number of all uploaded videos by the channel.
@@ -220,7 +219,7 @@ Clear external links from redirects.
 **System Load**: Average
 
 ***
-## sidebar section
+## SIDEBAR SECTION
 ###### [collapse-livechat]
 ### Hide livechat
 Collapse or removes the livechat block from the video page.
