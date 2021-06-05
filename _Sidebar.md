@@ -1,10 +1,10 @@
-**header section**
+### HEADER SECTION
 
 [Short Header](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#header-short)
 
 [unPin Header](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#header-unpin)
 
-**other section**
+**OTHER SECTION**
 
 [The default tab on the channel page]( https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#default-channel-tab)
 
@@ -48,7 +48,7 @@
 
 [Remaining Time](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#remaining-time)
 
-**comments section**
+**COMMENTS SECTION**
 
 [Disable comments](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#disable-comments)
 
@@ -56,7 +56,7 @@
 
 [Square avatars](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#square-avatars)
 
-**details section**
+**DETAILS SECTION**
 
 [Show channel videos count](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#show-channel-videos-count)
 
@@ -64,7 +64,7 @@
 
 [Clear links from redirects](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#disable-redirect-page)
 
-**sidebar section**
+**SIDEBAR SECTION**
 
 [Hide livechat](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#collapse-livechat)
 
