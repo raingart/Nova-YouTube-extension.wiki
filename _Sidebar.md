@@ -1,6 +1,9 @@
 **header section**
+
 [Short Header](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#header-short)
+
 [unPin Header](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#header-unpin)
+
 **other section**
 [The default tab on the channel page]( https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#default-channel-tab)
 [Disable page sleep](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#disable-page-sleep)
