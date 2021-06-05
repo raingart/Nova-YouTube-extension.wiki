@@ -95,7 +95,7 @@ When pressed on the keyboard, it switches focus from all elements (except text i
 
 ***
 ###### [pause-background-tab]
-### Pauses playing videos in other tabs. 
+### Pauses playing videos in other tabs
 Stops playing videos in background tabs when playing in the current tab. Allows you to play only one instance of the video. Works in other browser instances too, Except Incognoio Mode.
 
 ***
