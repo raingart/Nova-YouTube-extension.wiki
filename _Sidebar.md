@@ -49,6 +49,7 @@
 [Remaining Time](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#remaining-time)
 
 **comments section**
+
 [Disable comments](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#disable-comments)
 
 [Expand comments](https://github.com/raingart/Nova-YouTube-extension/wiki/Plugin-specifications#expand-comments)
