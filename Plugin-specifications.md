@@ -8,7 +8,7 @@ This page contains a description of the plugins available in the "Nova YouTubeâ„
 Makes the header bar compact.
 
 ***
-###### [header-unpin]
+###### [header-unfixed]
 ### unPin Header
 Header scrolls with the page. Useful for smaller screens.
 
@@ -28,23 +28,23 @@ Automatically clicks on "YES" the message "Video paused". To continue playback.
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-page-sleep.png" width="400">
 
 ***
-###### [normalize-videos-title]
+###### [thumbnails-title-normalize]
 ### Normalize videos title
 Many channels abuse CAPITAL lettersin the videos title.
 There are two ways to normalize.
 1. Via CSS a very fast and easy way. _But it is global (Affects all title). And for example, the abbreviations of the "CPU, GPU" will turn into "Cpu, gpu", which is incorrect._
 2. Parse through regex (regular expression) To skip titile if it uses more than a few words. _This method creates a high load and can slow down the page. But most importantly, sometimes it leads to the fact that after by Youtube shuffle the results of the issuance, the old titles may remain with other videos._
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/normalize-videos-title.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-title-normalize.png" width="740">
 
 **System Load**: High
 
 ***
-###### [global-rating-bars]
+###### [thumbnails-rating]
 ### Rating Preview for Youtube
 Shows videos rating bar over videos thumbnail
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/global-rating-bars.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-rating.png" width="640">
 
 **System Load**: High
 
@@ -60,16 +60,16 @@ Shows the scroll button to the top of the page when lowering it.
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/scroll-to-top.png" width="740">
 
 ***
-###### [thumbnail-clear]
+###### [thumbnails-preview-clear]
 ### Clear videos thumbnails
 Replaces the clickbait preview specified by the author for one of the images inside the videos.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnail-clear.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-preview-clear.png" width="640">
 
 **System Load**: High
 
 ***
-###### [mark-watched]
+###### [thumbnails-watched]
 ### Mark watched
 Marks the watched thumbnail. 
 
@@ -86,7 +86,7 @@ Automatically clicks on the "Skip ad" button in the player.
 **Known bug**: Sometimes the button is blocked by Youtube so quickly that the plugin fails to click on it and it is not possible to run the advertisement.
 
 ***
-###### [player-focused-onkeydown]
+###### [player-hotkeys-focused]
 ### Player hotkeys always active
 When pressed on the keyboard, it switches focus from all elements (except text input) to the player itself. Simplifying the use of player hot keys.
 
@@ -98,11 +98,11 @@ When pressed on the keyboard, it switches focus from all elements (except text i
 Stops playing videos in background tabs when playing in the current tab. Allows you to play only one instance of the video. Works in other browser instances too, Except Incognoio Mode.
 
 ***
-###### [fixed-player-scroll]
+###### [player-fixed-scroll]
 ### Pin player while scrolling
 Fixes the video player in focus while scrolling the page.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fixed-player-scroll.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-fixed-scroll.png">
 
 **Known bug**: Progressbar may not match in docked mode.
 **Known bug**: After returning to the place of the player, its shiran may not be updated
@@ -115,11 +115,11 @@ When you start the tab sets the quality of the video being played. In iframe wor
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-quality.png">
 
 ***
-###### [video-speed-wheel]
+###### [rate-wheel]
 ### Video playback speed with mousewheel
 Change the speed of video playback with the mouse mouse + keyboard key.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-speed-wheel.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/rate-wheel.png" width="740">
 
 **Known bug**: If "Default speedup" is not a multiple of "Step"(Rate), then the speed change at the moment of initialization, the speed is equal to the minimum (x0.25)
 
@@ -130,7 +130,7 @@ Change the speed of video playback with the mouse mouse + keyboard key.
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-indicator.png" width="740">
 
 ***
-###### [pause-autoplay]
+###### [video-autopause]
 ### Video autopause
 Disables autoplay
 
@@ -154,33 +154,33 @@ Allows you to change the volume of the video with the mouse. It works only when 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/volume-wheel.png" width="740">
 
 ***
-###### [fly-video-progress-bar]
+###### [player-fixed-progress-bar]
 ### Fly player progress bar
 Shows a miniature player progress bar when hidden by default
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/fly-video-progress-bar.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-fixed-progress-bar.png">
 
 ***
-###### [remaining-time]
+###### [time-remaining]
 ### Remaining Time
 Show the remaining time inside the player.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/remaining-time.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/time-remaining.png">
 
 ***
 ## COMMENTS SECTION
-###### [disable-comments]
+###### [comments-disable]
 ### Disable comments
 Removes the comment block from the video page.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-comments.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-disable.png" width="740">
 
 ***
-###### [expand-comments]
+###### [comments-expand]
 ### Expand comments
 Auto click to "Read more" on comment. "Expand view reply" - show comments to a comment.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/expand-comments.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-expand.png" width="740">
 
 ***
 ###### [square-avatars]
@@ -189,38 +189,38 @@ Replaces round avatars with square ones
 
 ***
 ## DETAILS SECTION
-###### [show-channel-videos-count]
+###### [channel-videos-count]
 ### Show channel videos count
 Displays the number of all uploaded videos by the channel.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/show-channel-videos-count.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/channel-videos-count.png">
 
 _**Correct work may require a personal "YouTube API key"**_
 
 **Known bug**: Wrong order. First videos count.
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/show-channel-videos-count_wrong_order.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/channel-videos-count_wrong_order.png">
 
 **System Load**: Average
 
 ***
-###### [expand-description-video]
+###### [video-description-expand]
 ### Expands video description
 Opens a full text video description
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/expand-description-video.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-description-expand.png">
 
 ***
-###### [disable-redirect-page]
+###### [redirect-disable]
 ### Clear links from redirects
 Clear external links from redirects.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-redirect-page.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/redirect-disable.png">
 
 **System Load**: Average
 
 ***
 ## SIDEBAR SECTION
-###### [collapse-livechat]
+###### [livechat-collapse]
 ### Hide livechat
 Collapse or removes the livechat block from the video page.
 
