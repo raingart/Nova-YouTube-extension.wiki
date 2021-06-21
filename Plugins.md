@@ -98,11 +98,11 @@ When pressed on the keyboard, it switches focus from all elements (except text i
 Stops playing videos in background tabs when playing in the current tab. Allows you to play only one instance of the video. Works in other browser instances too, Except Incognoio Mode.
 
 ***
-###### [player-fixed-scroll]
+###### [player-float-scroll]
 ### Pin player while scrolling
 Fixes the video player in focus while scrolling the page.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-fixed-scroll.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-float-scroll.png">
 
 **Known bug**: Progressbar may not match in docked mode.
 **Known bug**: After returning to the place of the player, its shiran may not be updated
@@ -154,11 +154,11 @@ Allows you to change the volume of the video with the mouse. It works only when 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/volume-wheel.png" width="740">
 
 ***
-###### [player-fixed-progress-bar]
+###### [player-float-progress-bar]
 ### Fly player progress bar
 Shows a miniature player progress bar when hidden by default
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-fixed-progress-bar.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-float-progress-bar.png">
 
 ***
 ###### [time-remaining]
@@ -166,6 +166,15 @@ Shows a miniature player progress bar when hidden by default
 Show the remaining time inside the player.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/time-remaining.png">
+
+***
+###### [video-screenshot]
+### Take video screenshot
+
+***
+###### [player-loop]
+### Loop playback
+Loops video playback
 
 ***
 ## COMMENTS SECTION
@@ -220,7 +229,7 @@ Clear external links from redirects.
 
 ***
 ## SIDEBAR SECTION
-###### [livechat-collapse]
+###### [livechat-visibility]
 ### Hide livechat
 Collapse or removes the livechat block from the video page.
 
