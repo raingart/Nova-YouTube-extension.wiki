@@ -80,7 +80,7 @@ Marks the watched thumbnail.
 ### Show time in page title
 Show the current time of the video on the title. It makes sense if you are listening in the background and do not want to switch to the tab to find out how much time is left.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/page-title-time.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/page-title-time.png">
 
 ***
 ## PLAYER SECTION
