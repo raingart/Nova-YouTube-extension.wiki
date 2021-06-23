@@ -184,6 +184,12 @@ Show the remaining time inside the player.
 Loops video playback
 
 ***
+###### [player-resume-playback]
+### Resume playback time
+Stores the last playing time in the tab. On page reload, restoring the last progress time.
+Attention! [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same
+
+***
 ## COMMENTS SECTION
 ###### [comments-disable]
 ### Disable comments
