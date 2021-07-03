@@ -69,13 +69,6 @@ Replaces the clickbait preview specified by the author for one of the images ins
 **System Load**: High
 
 ***
-###### [thumbnails-watched]
-### Mark watched
-Marks the watched thumbnail. 
-
-**Requires** turn on [YouTube History](https://myactivity.google.com/activitycontrols/youtube)
-
-***
 ###### [page-title-time]
 ### Show time in page title
 Show the current time of the video on the title. It makes sense if you are listening in the background and do not want to switch to the tab to find out how much time is left.
