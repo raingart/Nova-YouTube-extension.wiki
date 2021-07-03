@@ -7,4 +7,4 @@
 
 7. Final step. Test: Repeat step 4. If there are no Errors, then you have succeeded. Copy the key and add to the extension.
 
-### And remember, you can always find [giude videos](https://www.youtube.com/results?search_query=How+to+create+a+YouTube+API+key&sp=CAASBAgFEAE%253D)
+### And remember, you can always find [guide videos](https://www.youtube.com/results?search_query=How+to+create+a+YouTube+API+key&sp=CAASBAgFEAE%253D)
