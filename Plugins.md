@@ -14,7 +14,7 @@ Header scrolls with the page. Useful for smaller screens.
 
 ***
 ## OTHER SECTION
-###### [default-channel-tab]
+###### [channel-default-tab]
 ### The default tab on the channel page
 By default, the "Home" tab is uninformative and useless. The specified tab will be active when opening users or channel pages.
 
@@ -178,6 +178,8 @@ Show the remaining time inside the player.
 ###### [video-screenshot]
 ### Take video screenshot
 
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-screenshot.png">
+
 ***
 ###### [player-loop]
 ### Loop playback
@@ -187,7 +189,7 @@ Loops video playback
 ###### [player-resume-playback]
 ### Resume playback time
 Stores the last playing time in the tab. On page reload, restoring the last progress time.
-Attention! [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same
+Attention! [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
 
 ***
 ## COMMENTS SECTION
