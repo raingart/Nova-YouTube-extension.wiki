@@ -171,7 +171,7 @@ Show the remaining time inside the player.
 ###### [video-screenshot]
 ### Take video screenshot
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-screenshot.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-screenshot.png">
 
 ***
 ###### [player-loop]
