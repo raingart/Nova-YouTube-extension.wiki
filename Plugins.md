@@ -188,7 +188,7 @@ Attention! [YouTube History](https://myactivity.google.com/activitycontrols/yout
 ## COMMENTS SECTION
 ###### [comments-disable]
 ### Disable comments
-Removes the comment block from the video page.
+Disable the comment block from the video page.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-disable.png" width="740">
 
