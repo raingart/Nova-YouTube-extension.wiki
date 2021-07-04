@@ -119,13 +119,14 @@ When you start the tab sets the quality of the video being played. In iframe wor
 ### Video playback speed with mousewheel
 Change the speed of video playback with the mouse mouse + keyboard key.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/rate-wheel.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/rate-wheel.png">
 
 **Known bug**: If "Default speedup" is not a multiple of "Step"(Rate), then the speed change at the moment of initialization, the speed is equal to the minimum (x0.25)
 
 ***
 ###### [player-indicator]
 ### Replace default indicator (bezel)
+Replaces the default indicator with a custom one.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-indicator.png" width="740">
 
