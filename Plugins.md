@@ -3,6 +3,11 @@ This page contains a description of the plugins available in the "Nova YouTubeâ„
 **Attention** information may be outdated and may differ from the current version.
 
 ## HEADER SECTION
+###### [page-logo-url]
+### YouTube logo link
+Replacing the YouTube Logo link with your own.
+
+***
 ###### [header-short]
 ### Short Header
 Makes the header bar compact.
