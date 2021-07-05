@@ -73,6 +73,8 @@ Replaces the clickbait preview specified by the author for one of the images ins
 
 **System Load**: High
 
+**Known bug**: If you use sorting `Sort by` on the channel page, then images are not replaced.
+
 ***
 ###### [page-title-time]
 ### Show time in page title
@@ -87,8 +89,6 @@ Show the current time of the video on the title. It makes sense if you are liste
 Automatically clicks on the "Skip ad" button in the player.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png">
-
-**Known bug**: Sometimes the button is blocked by Youtube so quickly that the plugin fails to click on it and it is not possible to run the advertisement.
 
 ***
 ###### [player-hotkeys-focused]
