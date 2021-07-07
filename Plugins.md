@@ -30,6 +30,15 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/default-channel-tab.png" width="640">
 
 ***
+###### [redirect-disable]
+### Clear links from redirects
+Clear external links from redirects.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/redirect-disable.png">
+
+**System Load**: Average
+
+***
 ###### [disable-page-sleep]
 ### Disable page sleep
 Automatically clicks on "YES" the message "Video paused". To continue playback.
@@ -252,15 +261,6 @@ _**Correct work may require a personal "YouTube API key"**_
 Opens a full text video description
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-description-expand.png">
-
-***
-###### [redirect-disable]
-### Clear links from redirects
-Clear external links from redirects.
-
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/redirect-disable.png">
-
-**System Load**: Average
 
 ***
 ## SIDEBAR SECTION
