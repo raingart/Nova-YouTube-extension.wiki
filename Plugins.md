@@ -66,7 +66,6 @@ _**Correct work may require a personal "YouTube API key"**_
 Shows the scroll button to the top of the page when lowering it.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/scroll-to-top.png" width="740">
-
 ***
 ###### [thumbnails-preview-clear]
 ### Clear videos thumbnails
@@ -74,9 +73,13 @@ Replaces the clickbait preview specified by the author for one of the images ins
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-preview-clear.png" width="640">
 
-**System Load**: High
+***
+###### [thumbnails-watched]
+### Mark watched
 
-**Known bug**: If you use sorting `Sort by` on the channel page, then images are not replaced.
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-watched.png">
+
+**Known bug**: Only the outline/border works. Other selection methods do not work!
 
 ***
 ###### [page-title-time]
@@ -142,6 +145,19 @@ Replaces the default indicator with a custom one.
 ###### [video-autopause]
 ### Video autopause
 Disables autoplay
+
+***
+###### [player-buttons-custom]
+### Custom buttons
+Possibility to select additional buttons in the player.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-indicator.png">
+
+List of available buttons:
+* toggle speed - Toggle video speed. If the initial video speed is different from the default. Switch between default rate and initial
+* screenshot - Take video screenshot
+* thumbnail - See video thumbnail
+* pop-up player - Open embed player in a new window.
 
 ***
 ###### [theater-mode]
