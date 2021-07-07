@@ -3,8 +3,8 @@ This page contains a description of the plugins available in the "Nova YouTubeâ„
 **Attention** information may be outdated and may differ from the current version.
 
 ## HEADER SECTION
-###### [page-logo-url]
-### YouTube logo link
+###### [page-logo]
+### YouTube logo
 Setting the YouTube Logo link.
 
 ***
@@ -192,11 +192,11 @@ Attention! [YouTube History](https://myactivity.google.com/activitycontrols/yout
 
 ***
 ## COMMENTS SECTION
-###### [comments-disable]
-### Disable comments
-Disable the comment block from the video page.
+###### [comments-visibility]
+### Hide comments
+Disable/hide the comment block from the video page.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-disable.png" width="740">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-visibility.png" width="740">
 
 ***
 ###### [comments-expand]
