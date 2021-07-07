@@ -127,7 +127,8 @@ Fixes the video player in focus while scrolling the page.
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-float-scroll.png">
 
 **Known bug**: Progressbar may not match in docked mode.
-**Known bug**: After returning to the place of the player, its shiran may not be updated
+
+**Known bug**: After returning to the place of the player, its shiran may not be updated.
 
 ***
 ###### [video-quality]
