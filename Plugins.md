@@ -11,6 +11,7 @@ Setting the YouTube Logo link.
 ###### [header-short]
 ### Short Header
 Makes the header bar compact.
+
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-short.png" width="740">
 
 ***
