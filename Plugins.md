@@ -69,11 +69,11 @@ Shows the scroll button to the top of the page when lowering it.
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/scroll-to-top.png" width="740">
 
 ***
-###### [thumbnails-preview-clear]
+###### [thumbnails-clear]
 ### Clear videos thumbnails
 Replaces the clickbait preview specified by the author for one of the images inside the videos.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-preview-clear.png" width="640">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear.png" width="640">
 
 ***
 ###### [thumbnails-watched]
