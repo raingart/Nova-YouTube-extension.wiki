@@ -153,7 +153,7 @@ Disables autoplay
 ### Custom buttons
 Possibility to select additional buttons in the player.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-indicator.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-buttons-custom.png">
 
 List of available buttons:
 * toggle speed - Toggle video speed. If the initial video speed is different from the default. Switch between default rate and initial
