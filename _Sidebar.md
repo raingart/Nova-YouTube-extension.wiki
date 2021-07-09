@@ -81,3 +81,5 @@
 [Hide livechat](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#livechat-visibility)
 
 [Show Playlist Duration](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-duration)
+
+[Reverse playlist order](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-reverse)
