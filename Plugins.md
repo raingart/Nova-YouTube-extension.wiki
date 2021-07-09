@@ -47,7 +47,7 @@ Automatically clicks on "YES" the message "Video paused". To continue playback.
 
 ***
 ###### [thumbnails-title-normalize]
-### Normalize videos title
+### Normalize title
 Many channels abuse CAPITAL lettersin the videos title.
 There are two ways to normalize.
 1. Via CSS a very fast and easy way. _But it is global (Affects all title). And for example, the abbreviations of the "CPU, GPU" will turn into "Cpu, gpu", which is incorrect._
@@ -274,6 +274,11 @@ Collapse or removes the livechat block from the video page.
 ### Show Playlist Duration
 Summarizes the total time of available videos in the playlist.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-duration.png">
+***
+###### [playlist-reverse]
+### Reverse playlist order
+Allows you to play the playlist in chronological order.
+
+**Caution!** The plugin is technically incorrect implementation. Previous button does not work. Correct rotation of the playlist structure is not available to the author.
 
 **System Load**: Average
