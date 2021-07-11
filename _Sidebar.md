@@ -2,7 +2,7 @@
 
 [YouTube logo](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-logo)
 
-[Short Header](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-short)
+[Compact header](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-short)
 
 [Header unfixed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-unfixed)
 
@@ -14,21 +14,21 @@
 
 [Disable page sleep](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-page-sleep)
 
-[Normalize videos title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#normalize-videos-title)
+[Normalize title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-title-normalize)
 
-[Rating Preview for Youtube](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-rating)
+[Rating Preview](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-rating)
 
 [Scroll to top button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scroll-to-top)
 
-[Clear videos thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-clear)
+[Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-clear)
 
 [Mark watched](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#mark-watched)
 
-[Show time in page title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
+[Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
 
 ### PLAYER SECTION
 
-[Auto click on skip ad button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
+[Ad Skipper](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
 
 [Player hotkeys always active](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-hotkeys-focused)
 
@@ -38,7 +38,7 @@
 
 [Video quality](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-quality)
 
-[Video playback speed with mousewheel](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rate-wheel)
+[Playback speed control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rate-wheel)
 
 [Replace default indicator (bezel)](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-indicator)
 
@@ -50,9 +50,9 @@
 
 [Time jump](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#time-jump)
 
-[Mouse wheel volume control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#volume-wheel)
+[Volume control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#volume-wheel)
 
-[Fly player progress bar](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-float-progress-bar)
+[Float player progress bar](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-float-progress-bar)
 
 [Remaining Time](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#remaining-time)
 
@@ -60,7 +60,7 @@
 
 [Loop playback](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-loop)
 
-[Resume playback time](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resume-playback)
+[Resume playback time state](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resume-playback)
 
 ### COMMENTS SECTION
 
