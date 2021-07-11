@@ -28,7 +28,7 @@
 
 ### PLAYER SECTION
 
-[Ad Skipper](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
+[Ad Video Skip](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
 
 [Player hotkeys always active](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-hotkeys-focused)
 
