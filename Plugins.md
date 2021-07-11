@@ -9,7 +9,7 @@ Setting the YouTube Logo link.
 
 ***
 ###### [header-short]
-### Short Header
+### Compact header
 Makes the header bar compact.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-short.png" width="740">
@@ -59,7 +59,7 @@ There are two ways to normalize.
 
 ***
 ###### [thumbnails-rating]
-### Rating Preview for Youtube
+### Rating Preview
 Shows videos rating bar over videos thumbnail
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-rating.png" width="640">
@@ -79,7 +79,7 @@ Shows the scroll button to the top of the page when lowering it.
 
 ***
 ###### [thumbnails-clear]
-### Clear videos thumbnails
+### 
 Replaces the clickbait preview specified by the author for one of the images inside the videos.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear.png" width="640">
@@ -94,7 +94,7 @@ Replaces the clickbait preview specified by the author for one of the images ins
 
 ***
 ###### [page-title-time]
-### Show time in page title
+### Show time in tab title
 Show the current time of the video on the title. It makes sense if you are listening in the background and do not want to switch to the tab to find out how much time is left.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/page-title-time.png">
@@ -102,7 +102,7 @@ Show the current time of the video on the title. It makes sense if you are liste
 ***
 ## PLAYER SECTION
 ###### [ad-skip-button]
-### Auto click on skip ad button
+### Ad Skipper
 Automatically clicks on the "Skip ad" button in the player.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png">
@@ -139,7 +139,7 @@ When you start the tab sets the quality of the video being played. In iframe wor
 
 ***
 ###### [rate-wheel]
-### Video playback speed with mousewheel
+### Playback speed control
 Change the speed of video playback with the mouse mouse + keyboard key.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/rate-wheel.png">
@@ -181,18 +181,18 @@ Switches the video player to the width of the screen.
 ***
 ###### [time-jump]
 ### Time jump
-When clicking on a combination of hot keys, skip the time moment in seconds. For example, an advertising insert.
+Skip time in seconds when clicking on specified hot keys. For example, an advertising insert.
 
 ***
 ###### [volume-wheel]
-### Mouse wheel volume control
+### Volume control
 Allows you to change the volume of the video with the mouse. It works only when the mouse is in the area of ​​the player.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/volume-wheel.png" width="740">
 
 ***
 ###### [player-float-progress-bar]
-### Fly player progress bar
+### Float player progress bar
 Shows a miniature player progress bar when hidden by default
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-float-progress-bar.png">
@@ -217,7 +217,7 @@ Loops video playback
 
 ***
 ###### [player-resume-playback]
-### Resume playback time
+### Resume playback time state
 Stores the last playing time in the tab. On page reload, restoring the last progress time.
 Attention! [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
 
