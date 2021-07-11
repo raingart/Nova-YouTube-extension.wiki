@@ -102,7 +102,7 @@ Show the current time of the video on the title. It makes sense if you are liste
 ***
 ## PLAYER SECTION
 ###### [ad-skip-button]
-### Ad Skipper
+### Ad Skip
 Automatically clicks on the "Skip ad" button in the player.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/ad-skip-button.png">
