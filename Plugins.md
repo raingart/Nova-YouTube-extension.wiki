@@ -90,7 +90,7 @@ Replaces the clickbait preview specified by the author for one of the images ins
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-watched.png">
 
-**Known bug**: Only the outline/border works. Other selection methods do not work!
+**Known bug**: Only the outline/border works. Other selection methods in Chome\ium do not work!
 
 ***
 ###### [page-title-time]
@@ -279,6 +279,6 @@ Summarizes the total time of available videos in the playlist.
 ### Reverse playlist order
 Allows you to play the playlist in chronological order.
 
-**Caution!** The plugin is technically incorrect implementation. Previous button does not work. Correct rotation of the playlist structure is not available to the author.
+**Caution!** The plugin is technically incorrect implementation. Previous button does not work. Correct rotation of the playlist structure is not available.
 
 **System Load**: Average
