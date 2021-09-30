@@ -25,7 +25,19 @@ In order not to repeat the mistakes of my predecessors, I initially chose the pa
 Web Events turned out to be not omnipotent, and probably half of all the possibilities had to be implemented by observing elements on a constant DOM. That is, in the design of YouTube pages. In essence, repeating then the path of the rewritten Iridium. I even thought to quit writing another extension. But the author of Iridium was so slow to add new features (a couple of months). That this allowed me not to abandon this project. Although even then I wanted it.
 I wrote an extension, and tried to implement everything so that whoever gets it in the future could restore most of the functions by changing the selectors. Also, the structure in the form of plugins will allow you to disable those parts that will stop working in the future. In general, I did everything to make the extension crash-resistant. And plugins are standalone. If someone wants to cut them out for their userScript. I'm not sure if it worked. But I did everything I could.
 
-When the extension more or less took shape, I started looking for an opportunity to port it to userScript. Since after the "second browser war" only one and a half browsers survived, this is Chromium and Firefox. And Firefox treated its users so disgustingly. Constantly redesigning and ditching old extensions in favor of Google's crx. That is, in fact, there is only one browser left.
+When the extension more or less took shape, I started looking for an opportunity to port it to UserScript. Since after the "second browser war" only one and a half browsers survived, this is Chromium and Firefox. And Firefox treated its users so disgustingly. Constantly redesigning and ditching old extensions in favor of Google's crx. That is, in fact, there is only one browser left.
 In such a monopoly, porting to userScript has proven to be a matter of the extension's survival.
 
-But I just wanted to quit this extension. I originally wanted it to get popular and I could dump it to
+### Webstore
+Now the UserScript version has turned into a beta version of the extension.
+Publishing to Chrome Webstore got complicated:
+- Moderation takes a day or more.
+- Two-factor verification is required for publication.
+- Next year there will be a mandatory transition to manifest v3.
+
+All of this becomes a barrier. Instead of timely updates with fixes, I waste time on bureaucracy.
+As a result, UserScript becomes the main version. You can even call it a beta version. And the extension becomes legacy.
+
+### greasyfork vs openuserjs
+Why is there no version in greasyfork.org. I had a problem with him from the very beginning. I wrote to support several times, no one answered me. You cannot tweak the extension without necessarily changing the version.
+Compared to openuserjs.org, the moderation is much stricter. Also a more active community. Anarchy thrives on openuserjs with a lot of freedom. But greasyfork despite the seeming severity. Under this shkarloopa it turns out that malicious or useless scripts do not block even after a complaint. The only barrier is only at the time of publication. openuserjs is much less popular. Due to lack of moderation must suck out viruses. It turns out that this is not the case. And the overall quality of the scripts is the same as in greasyfork. Only publishing and maintaining is easier.
