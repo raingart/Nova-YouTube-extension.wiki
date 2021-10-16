@@ -12,8 +12,8 @@ After choosing the structure, it was necessary to choose a design. I liked [YouT
 
 ### Forerunners
 At first I wanted to compile the code with the extensions I already use. But as it turned out, most of them are minified without open src. Around that moment, one of the two extensions that conflicted YouTube + later renamed to [Iridium](https://github.com/ParticleCore/Iridium) whose author announced that he was starting to rewrite. Because he was fed up with the constant change in the design of YouTube (then he switched to Polymer) and most of the scripts have already completely broken due to the change in API. And there weren't many ready-made extensions.
-By the way, YouTube + was the successor of [YouTube Center](https://openuserjs.org/scripts/YePpHa/YouTube_Center), which also died in due time when YouTube was switching from flash to HTML5.
-And perhaps the only API that did not break was the choice of video quality - surprisingly, but probably it was simply found faster how to change it. And I just bumped into it.
+By the way, YouTube+ was the successor of [YouTube Center](https://openuserjs.org/scripts/YePpHa/YouTube_Center), which also died in due time when YouTube was switching from flash to HTML5. Btw the YouTube Center had an heir [maia-yt](https://github.com/YePpHa/maia-yt) was stillborn.
+And perhaps the only API that did not break was the choice of video quality - surprisingly, but probably it was simply found faster how to change it. And I just bumped into it. 
 
 The result was that I started writing the extension when there was a scorched field. All old scripts were broken. New ones are either minified, or their functionality is incredibly scarce.
 
