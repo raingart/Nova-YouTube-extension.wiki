@@ -58,19 +58,6 @@ There are two ways to normalize.
 **System Load**: High
 
 ***
-###### [thumbnails-rating]
-### Rating Preview
-Shows videos rating bar over videos thumbnail
-
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-rating.png" width="640">
-
-**System Load**: High
-
-**Known bug**: when shuffling by Youtube videos the rating is displayed to other video
-
-_**Correct work may require a personal "YouTube API key"**_
-
-***
 ###### [scroll-to-top]
 ### Scroll to top button
 Shows the scroll button to the top of the page when lowering it.
