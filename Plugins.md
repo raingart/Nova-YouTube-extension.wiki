@@ -58,15 +58,8 @@ There are two ways to normalize.
 **System Load**: High
 
 ***
-###### [scroll-to-top]
-### Scroll to top button
-Shows the scroll button to the top of the page when lowering it.
-
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/scroll-to-top.png" width="740">
-
-***
 ###### [thumbnails-clear]
-### 
+### Clear thumbnails
 Replaces the clickbait preview specified by the author for one of the images inside the videos.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear.png" width="640">
@@ -80,11 +73,32 @@ Replaces the clickbait preview specified by the author for one of the images ins
 **Known bug**: Only the outline/border works. Other selection methods in Chome\ium do not work!
 
 ***
+###### [thumbnails-mix-hide]
+### Hide 'Mix' thumbnails
+Hides the playlist of the video that you watched
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-mix-hide">
+
+***
+###### [scroll-to-top]
+### Scroll to top button
+Shows the scroll button to the top of the page when lowering it.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/scroll-to-top.png" width="740">
+
+***
 ###### [page-title-time]
 ### Show time in tab title
 Show the current time of the video on the title. It makes sense if you are listening in the background and do not want to switch to the tab to find out how much time is left.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/page-title-time.png">
+
+***
+###### [dark-theme]
+### Dark Theme
+Makes sense if your youtube cookie settings are automatically erased. Else use the button menu.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/Dark Theme.png">
 
 ***
 ## PLAYER SECTION
@@ -107,7 +121,7 @@ When pressed on the keyboard, it switches focus from all elements (except text i
 Stops playing videos in background tabs when playing in the current tab. Allows you to play only one instance of the video. Works in other browser instances too, Except Incognoio Mode.
 
 ***
-###### [player-float-scroll]
+###### [player-pin-scroll]
 ### Pin player while scrolling
 Fixes the video player in focus while scrolling the page.
 
@@ -166,6 +180,13 @@ Switches the video player to the width of the screen.
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/theater-mode.png">
 
 ***
+###### [subtitle-transparent]
+### Transparent subtitles (captions)
+Changes the subtitle background to transparent.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/subtitle-transparent.png">
+
+***
 ###### [time-jump]
 ### Time jump
 Skip time in seconds when clicking on specified hot keys. For example, an advertising insert.
@@ -176,6 +197,11 @@ Skip time in seconds when clicking on specified hot keys. For example, an advert
 Allows you to change the volume of the video with the mouse. It works only when the mouse is in the area of ​​the player.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/volume-wheel.png" width="740">
+
+***
+###### [player-control-autohide]
+### Hides the player control panel
+Hides the video control panel until you hover over it with the mouse
 
 ***
 ###### [player-float-progress-bar]
@@ -200,13 +226,27 @@ Show the remaining time inside the player.
 ***
 ###### [player-loop]
 ### Loop playback
-Loops video playback
+Loop video playback
+
+***
+###### [video-unblocker]
+### Unblock video
+If you see an error 'is not available in your country'. It simply redirects the video to an external [service](hooktube.com). Only works if the video is restricted to more than one country.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-unblocker.png">
 
 ***
 ###### [player-resume-playback]
 ### Resume playback time state
 Stores the last playing time in the tab. On page reload, restoring the last progress time.
 Attention! [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
+
+***
+###### [video-next-autoplay-disable]
+### Disable autoplay next video
+Makes sense if your youtube cookie settings are automatically erased. Else use the button in the player.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-next-autoplay-disable.png">
 
 ***
 ## COMMENTS SECTION
@@ -227,6 +267,8 @@ Auto click to "Read more" on comment. "Expand view reply" - show comments to a c
 ###### [square-avatars]
 ### Square avatars
 Replaces round avatars with square ones
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/square-avatars.png">
 
 ***
 ## DETAILS SECTION
@@ -252,6 +294,11 @@ Opens a full text video description
 
 ***
 ## SIDEBAR SECTION
+###### [related-visibility]
+### Hide related section
+Collapse or removes the related block (vertical video list on the right) from the video page.
+
+***
 ###### [livechat-visibility]
 ### Hide livechat
 Collapse or removes the livechat block from the video page.
