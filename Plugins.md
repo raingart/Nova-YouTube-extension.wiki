@@ -293,6 +293,11 @@ Opens a full text video description
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-description-expand.png">
 
 ***
+###### [description-timestamps-scroll]
+### Disable timestamps scrolling to player
+Useful for example when selecting music in playlist.
+
+***
 ## SIDEBAR SECTION
 ###### [related-visibility]
 ### Hide related section
