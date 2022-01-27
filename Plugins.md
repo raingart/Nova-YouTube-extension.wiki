@@ -39,6 +39,15 @@ Clear external links from redirects.
 **System Load**: Average
 
 ***
+###### [search-filter]
+### Search Filter
+Hides the specified channels on the search page.
+
+Youtube, because of its "[Filter bubble](https://wikipedia.org/wiki/Filter_bubble)", will forever impose on you channels that you were once subscribed to or they "intersect in your interests".
+
+**System Load**: Average
+
+***
 ###### [disable-page-sleep]
 ### Disable page sleep
 Automatically clicks on "YES" the message "Video paused". To continue playback.
