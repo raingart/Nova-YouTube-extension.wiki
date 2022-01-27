@@ -6,4 +6,6 @@
 6. (Optional*) An error message will appear. Find a link like this `https://console.developers.google.com/apis/library/youtube.googleapis.com?project=YOUR_PROJECT_ID` and `Click Enable API`
 7. Final step. Test: Repeat step 5. If there are no Errors, then you have succeeded. Copy the key to the extension.
 
-### And remember, you can always find [guide videos](https://www.youtube.com/results?search_query=How+to+create+a+YouTube+API+key&sp=CAASBAgFEAE%253D)
+#### Alternative guides
+- [Youtube video](https://www.youtube.com/results?search_query=How+to+create+a+YouTube+API+key&sp=CAASBAgFEAE%253D)
+- [Post (has image)](https://www.slickremix.com/docs/get-api-key-for-youtube/)
