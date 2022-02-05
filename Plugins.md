@@ -138,8 +138,6 @@ Fixes the video player in focus while scrolling the page.
 
 **Known bug**: Progressbar may not match in docked mode.
 
-**Known bug**: After returning to the place of the player, its shiran may not be updated.
-
 ***
 ###### [video-quality]
 ### Video quality
