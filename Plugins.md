@@ -258,6 +258,7 @@ If you see an error 'is not available in your country'. It simply redirects the 
 ###### [player-resume-playback]
 ### Resume playback time state
 Stores the last playing time in the tab. On page reload, restoring the last progress time.
+
 **Attention** [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
 
 ***
