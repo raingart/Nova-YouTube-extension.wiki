@@ -10,7 +10,7 @@ Change to a custom YouTube logo link.
 ***
 ###### [header-short]
 ### Compact header
-Makes the header bar compact.
+Makes the header bar short hight.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-short.png" width="740">
 
