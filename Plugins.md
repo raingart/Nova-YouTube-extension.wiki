@@ -71,15 +71,17 @@ Replaces the clickbait preview specified by the author for one of the images ins
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear.png" width="640">
 
+**Attention!** Not available for premier and live now.
+
 **System Load**: Average
 
 ***
 ###### [thumbnails-watched]
 ### Mark watched
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-watched.png">
+**Known bug!**: Only the outline/border works. Other selection methods in Chome\ium do not work!
 
-**Known bug**: Only the outline/border works. Other selection methods in Chome\ium do not work!
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-watched.png">
 
 ***
 ###### [thumbnails-mix-hide]
@@ -107,6 +109,8 @@ Show the current time of the video on the title. It makes sense if you are liste
 ### Dark Theme
 Makes sense if your youtube cookie settings are automatically erased. Else use the button menu.
 
+**Known bug!**: During the tests, a serious error was discovered. The plugin will reload the page for the changes to take effect. For example, it cycles through page reloads if another plugin or YouTube itself is blocking the desired cookie setting from being changed.
+
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/Dark Theme.png">
 
 ***
@@ -127,7 +131,7 @@ Automatically clicks on the "Skip ad" button in the player.
 ### Player hotkeys always active
 When pressed on the keyboard, it switches focus from all elements (except text input) to the player itself. Simplifying the use of player hot keys.
 
-**Known bug**: In the Window OS the operation of hot keys sometimes does not work. This is because of the sharing of focus as a browser tab bar and site container area.
+**Known bug!**: In the Window OS the operation of hot keys sometimes does not work. This is because of the sharing of focus as a browser tab bar and site container area.
 
 ***
 ###### [pause-background-tab]
@@ -137,11 +141,11 @@ Stops playing videos in background tabs when playing in the current tab. Allows 
 ***
 ###### [player-pin-scroll]
 ### Pin player while scrolling
-Fixes the video player in focus while scrolling the page.
+Fixes the video player in focus while scrolling the page. ([similar plugin](#:~:text=picture-in-picture))
+
+**Known bug!**: Progressbar may not match in docked mode.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-float-scroll.png">
-
-**Known bug**: Progressbar may not match in docked mode.
 
 ***
 ###### [video-quality]
@@ -155,9 +159,9 @@ When you start the tab sets the quality of the video being played. In iframe wor
 ### Playback speed control
 Change the speed of video playback with the mouse mouse + keyboard key.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/rate-wheel.png">
+**Known bug!**: If "Default speedup" is not a multiple of "Step"(Rate), then the speed change at the moment of initialization, the speed is equal to the minimum (x0.25)
 
-**Known bug**: If "Default speedup" is not a multiple of "Step"(Rate), then the speed change at the moment of initialization, the speed is equal to the minimum (x0.25)
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/rate-wheel.png">
 
 ***
 ###### [player-indicator]
@@ -179,10 +183,13 @@ Possibility to select additional buttons in the player.
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-buttons-custom.png">
 
 List of available buttons:
+* quick-quality - Does not apply to the next videos. Unlike property "Save manually selected for the same tab" in [similar plugin](#video-quality)
 * toggle speed - Toggle video speed. If the initial video speed is different from the default. Switch between default rate and initial
 * screenshot - Take video screenshot
-* thumbnail - See video thumbnail
+* picture-in-picture - [similar plugin](#player-pin-scroll)
 * pop-up player - Open embed player in a new window.
+* rotate - **Known bug!**: crops vertical video, fix not found.
+* thumbnail - See video thumbnail
 
 ***
 ###### [theater-mode]
@@ -213,12 +220,12 @@ Allows you to change the volume of the video with the mouse. It works only when 
 ***
 ###### [player-control-autohide]
 ### Hides the player control panel
-Hides the video control panel until you hover over it with the mouse
+Hides the video control panel until you hover over it with the mouse.
 
 ***
 ###### [player-float-progress-bar]
 ### Float player progress bar
-Shows a miniature player progress bar when hidden by default
+Shows a miniature player progress bar when the player control panel is hidden.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-float-progress-bar.png">
 
@@ -251,12 +258,14 @@ If you see an error 'is not available in your country'. It simply redirects the 
 ###### [player-resume-playback]
 ### Resume playback time state
 Stores the last playing time in the tab. On page reload, restoring the last progress time.
-Attention! [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
+**Attention!** [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
 
 ***
 ###### [video-next-autoplay-disable]
 ### Disable autoplay next video
 Makes sense if your youtube cookie settings are automatically erased. Else use the button in the player.
+
+**Known bug!**: During the tests, a serious error was discovered. The plugin will reload the page for the changes to take effect. For example, it cycles through page reloads if another plugin or YouTube itself is blocking the desired cookie setting from being changed.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-next-autoplay-disable.png">
 
@@ -295,11 +304,12 @@ Allows you to quickly look at the comments without losing focus on the video ([s
 ### Show channel videos count
 Displays the number of all uploaded videos by the channel.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/channel-videos-count.png">
-
 _**Correct work may require a personal "YouTube API key"**_
 
-**Known bug**: Wrong order. First videos count.
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/channel-videos-count.png">
+
+**Known bug!**: Wrong order. First videos count.
+
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/channel-videos-count_wrong_order.png">
 
 **System Load**: Average
@@ -314,7 +324,9 @@ Opens a full text video description
 ***
 ###### [description-timestamps-scroll]
 ### Disable timestamps scrolling to player
-Useful for example when selecting music in playlist.
+When you click on links with time markers on the video page, you will no longer scroll to the player. Useful for example when selecting music in playlist.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/description-timestamps-scroll.png">
 
 ***
 ###### [description-popup]
@@ -329,6 +341,8 @@ Allows you to quickly look at the description. Useful for small screens or long 
 ### Hide related section
 Collapse or removes the related block (vertical video list on the right) from the video page.
 
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/related-visibility.png">
+
 ***
 ###### [livechat-visibility]
 ### Hide livechat
@@ -339,11 +353,13 @@ Collapse or removes the livechat block from the video page.
 ### Show Playlist Duration
 Summarizes the total time of available videos in the playlist.
 
+**Attention!** Only works with playlists that have an end or are not very large.
+
 ***
 ###### [playlist-reverse]
 ### Reverse playlist order
 Allows you to play the playlist in chronological order.
 
-**Caution!** The plugin is technically incorrect implementation. Previous button does not work. Correct rotation of the playlist structure is not available.
+**Caution!**: The plugin is technically incorrect implementation. Previous button does not work. Correct rotation of the playlist structure is not available.
 
 **System Load**: Average
