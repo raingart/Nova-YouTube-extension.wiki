@@ -360,6 +360,6 @@ Summarizes the total time of available videos in the playlist.
 ### Reverse playlist order
 Allows you to play the playlist in chronological order.
 
-**Caution!**: The plugin is technically incorrect implementation. Previous button does not work. Correct rotation of the playlist structure is not available.
+**Caution!** The plugin is technically incorrect implementation. Previous button does not work. Correct rotation of the playlist structure is not available.
 
 **System Load**: Average
