@@ -1,2 +1,2 @@
 * [How to generate a YouTube API key?](https://github.com/raingart/Nova-YouTube-extension/wiki/How-to-generate-a-YouTube-API-key%3F)
-* [Features](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins)
+* [Plugins features](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins)
