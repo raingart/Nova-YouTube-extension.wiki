@@ -10,7 +10,9 @@
 
 [The default tab on the channel page]( https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#channel-default-tab)
 
-[Expands video description](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-description-expand)
+[Clear links from redirects](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#redirect-disable)
+
+[Search Filter](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-filter)
 
 [Disable page sleep](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-page-sleep)
 
@@ -18,13 +20,19 @@
 
 [Rating Preview](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-rating)
 
-[Scroll to top button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scroll-to-top)
-
 [Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-clear)
 
 [Mark watched](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#mark-watched)
 
+[Scroll to top button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scroll-to-top)
+
 [Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
+
+[Dark Theme](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#dark-theme)
+
+[Hide 'Mix' thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-mix-hide)
+
+[Disable shorts](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#shorts-disable)
 
 ### PLAYER SECTION
 
@@ -48,9 +56,13 @@
 
 [Theater Mode](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#theater-mode)
 
+[Transparent subtitles (captions)](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#subtitle-transparent)
+
 [Time jump](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#time-jump)
 
 [Volume control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#volume-wheel)
+
+[Hides the player control panel](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-control-autohide)
 
 [Float player progress bar](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-float-progress-bar)
 
@@ -60,7 +72,11 @@
 
 [Loop playback](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-loop)
 
+[Unblock video](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-unblocker)
+
 [Resume playback time state](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resume-playback)
+
+[Disable autoplay next video](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-next-autoplay-disable)
 
 ### COMMENTS SECTION
 
@@ -70,13 +86,21 @@
 
 [Square avatars](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#square-avatars)
 
+[Comments show in popup](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-popup)
+
 ### DETAILS SECTION
 
 [Show channel videos count](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#channel-videos-count)
 
-[Clear links from redirects](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#redirect-disable)
+[Expands video description](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-description-expand)
+
+[Disable timestamps scrolling to player](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#description-timestamps-scroll)
+
+[Description show in popup](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#description-popup)
 
 ### SIDEBAR SECTION
+
+[Hide related section](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#related-visibility)
 
 [Hide livechat](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#livechat-visibility)
 
