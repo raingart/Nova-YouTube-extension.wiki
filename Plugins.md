@@ -5,7 +5,7 @@ This page contains a description of the plugins available in the "Nova YouTubeâ„
 ## HEADER SECTION
 ###### [page-logo]
 ### YouTube logo
-Change to a custom YouTube logo link.
+Change to a custom YouTube logo link. For example, change the link to a channel that interests you or [subscriptions page](https://www.youtube.com/feed/subscriptions)
 
 ***
 ###### [header-short]
@@ -70,6 +70,8 @@ There are two ways to normalize.
 Replaces the clickbait preview specified by the author for one of the images inside the videos.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear.png" width="640">
+
+**System Load**: Average
 
 ***
 ###### [thumbnails-watched]
