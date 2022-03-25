@@ -71,7 +71,7 @@ Replaces the clickbait preview specified by the author for one of the images ins
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear.png" width="640">
 
-**Attention!** Not available for premier and live now.
+**Attention** not available for premier and live now.
 
 **System Load**: Average
 
@@ -258,7 +258,7 @@ If you see an error 'is not available in your country'. It simply redirects the 
 ###### [player-resume-playback]
 ### Resume playback time state
 Stores the last playing time in the tab. On page reload, restoring the last progress time.
-**Attention!** [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
+**Attention** [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
 
 ***
 ###### [video-next-autoplay-disable]
@@ -353,7 +353,7 @@ Collapse or removes the livechat block from the video page.
 ### Show Playlist Duration
 Summarizes the total time of available videos in the playlist.
 
-**Attention!** Only works with playlists that have an end or are not very large.
+**Attention** only works with playlists that have an end or are not very large.
 
 ***
 ###### [playlist-reverse]
