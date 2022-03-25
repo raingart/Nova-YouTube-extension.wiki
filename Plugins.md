@@ -5,7 +5,7 @@ This page contains a description of the plugins available in the "Nova YouTubeâ„
 ## HEADER SECTION
 ###### [page-logo]
 ### YouTube logo
-Setting the YouTube Logo link.
+Change to a custom YouTube logo link.
 
 ***
 ###### [header-short]
