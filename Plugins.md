@@ -36,8 +36,6 @@ Clear external links from redirects.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/redirect-disable.png">
 
-**System Load**: Average
-
 ***
 ###### [search-filter]
 ### Search Filter
@@ -108,6 +106,11 @@ Show the current time of the video on the title. It makes sense if you are liste
 Makes sense if your youtube cookie settings are automatically erased. Else use the button menu.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/Dark Theme.png">
+
+***
+###### [shorts-disable]
+### Disable shorts
+Hides short-videos from pages. And redirects open links to a page with a standard player.
 
 ***
 ## PLAYER SECTION
@@ -196,7 +199,7 @@ Changes the subtitle background to transparent.
 ***
 ###### [time-jump]
 ### Time jump
-Skip time in seconds when clicking on specified hot keys. For example, an advertising insert.
+Skip time in seconds when press hotkeys. For example, an advertising insert.
 
 ***
 ###### [volume-wheel]
@@ -278,6 +281,13 @@ Replaces round avatars with square ones
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/square-avatars.png">
 
 ***
+###### [comments-popup]
+### Comments show in popup
+Allows you to quickly look at the comments without losing focus on the video ([similar plugin](#player-pin-scroll)), and without wasting time scrolling
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-popup.png">
+
+***
 ## DETAILS SECTION
 ###### [channel-videos-count]
 ### Show channel videos count
@@ -303,6 +313,13 @@ Opens a full text video description
 ###### [description-timestamps-scroll]
 ### Disable timestamps scrolling to player
 Useful for example when selecting music in playlist.
+
+***
+###### [description-popup]
+### Description show in popup
+Allows you to quickly look at the description. Useful for small screens or long text descriptions.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/description-popup.png">
 
 ***
 ## SIDEBAR SECTION
