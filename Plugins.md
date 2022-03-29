@@ -116,7 +116,12 @@ Makes sense if your youtube cookie settings are automatically erased. Else use t
 ***
 ###### [shorts-disable]
 ### Disable shorts
-Hides short-videos from pages. And redirects open links to a page with a standard player.
+Hides short videos thumbnails from pages. And redirects open links to a page with a standard player.
+
+***
+###### [premiere-hide]
+### Hide Premieres
+Hides Premieres videos thumbnails from pages. If you don't care about uncoming videos.
 
 ***
 ## PLAYER SECTION
