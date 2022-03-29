@@ -188,7 +188,7 @@ List of available buttons:
 * screenshot - Take video screenshot
 * picture-in-picture - [similar plugin](#player-pin-scroll)
 * pop-up player - Open embed player in a new window.
-* rotate - **Known bug!**: crops vertical video, fix not found.
+* rotate - Rotate video.
 * thumbnail - See video thumbnail
 
 ***
