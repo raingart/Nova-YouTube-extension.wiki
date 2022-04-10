@@ -38,8 +38,37 @@ Publishing to Chrome Webstore got complicated:
 All of this becomes a barrier. Instead of timely updates with fixes, I waste time on bureaucracy.
 As a result, UserScript becomes the main version. You can even call it a beta version. And the extension becomes legacy.
 
-### greasyfork vs openuserjs
-Why is there no version in greasyfork.org. I had a problem with him from the very beginning. I wrote to support several times, no one answered me. You cannot tweak the extension without necessarily changing the version.
-Compared to openuserjs.org, the moderation is much stricter. Also a more active community. Anarchy thrives on openuserjs with a lot of freedom. But greasyfork despite the seeming severity. Under this shell it turns out that malicious or useless scripts do not block even after a complaint. The only barrier is only at the time of publication. openuserjs is much less popular. Due to lack of moderation must suck out viruses. It turns out that this is not the case. And the overall quality of the scripts is the same as in greasyfork. Only publishing and maintaining is easier.
+### Now state
+Nova was developed with code unification for userscript and browser extensions in mind. That is, you can build from one source without changing anything in the plugins.
 
-**Upd(early 2022)** openuserjs has gone crap. The period of anarchy ended, they began to introduce new types of protection. In the beginning, there were mandatory requirements to indicate the update link and the license. Now captcha with restrictions on entry from different devices. Fuck became. At the same time, the site continues to crash with an error of 500. If they don't stop acting up - [developers answer](https://github.com/OpenUserJS/OpenUserJS.org/issues/1928), I'll delete all scripts and send them to fuck.
+It is also very convenient that Nova is modular, where each plugin is a separate file. Which makes tracking easier.
+
+But with the advent of manifest v3, it will probably change
+
+In fact, the extension is a highly simplified analogue of monkey. But monkey works better and faster than my implementation. Because the userscript version is faster than the extension.
+
+#### Disadvantages
+In userscript, the settings page displays the latest version of the plugins. Which may differ from the one installed by the user. And new or changed plugins won't work.
+It would be nice if the settings file was generated from the user's current plugins. But this was not achieved. A site with settings cannot receive scripts from userscript.
+
+The design of the settings page is not convenient. The map is a failed attempt at structuring settings. It was probably much better to select the settings with tabs. But I'm too lazy to make new designs
+
+The disadvantages include that the plugins on the settings page are randomly generated. So it will not work out according to their position. Perhaps it is worth sorting them by id or alphabetical names?
+
+### Future
+#### Manifest v3
+Google sent me a message that at the beginning of 2023 disable the ability to update Manifest v2 extensions
+And a little later, he will issue "orders" (some stickers next to the author's name) for everyone who translates all their extensions for Manifest v2. Apparently to encourage the transition.
+
+I tried updating Manifest to v3. But not well. I will probably inform all users in the future that I will not be able to publish new versions of the extension. And I will only support the userscript version.
+
+#### Invidious
+Maybe I'll try to make an analogue of Nova for [Invidious](https://yewtu.be). At the moment, apart from a script for redirect from youtube, nothing exists. I may be the pioneer there. Another question is whether someone needs it, I don’t know. Even if I do something, it will be very little functional.
+
+#### Similar scripts:
+- [Improve YouTube!](https://github.com/code-for-charity/YouTube-Extension)
+- [enhancer](https://www.mrfdev.com/enhancer-for-youtube)
+- [Magic Actions for YouTube™](https://www.mycinema.pro/)
+- lite YouTube mirror [Invidious](https://yewtu.be), [src](https://github.com/iv-org/invidious)
+
+Looking back, I understand that Nova is hopeless and no one needs it. The list above is a clear demonstration of the fact that there are much more advanced extensions. And with the dominance of smartphones, it becomes clear that the future lies with applications. And I remain in the past. Smartphones have already become the main source of content consumption. And PCs are only used to create content. Probably the authors of Iridium and YouTube Center understood this even then. That the eclipse of the PC is approaching and it is pointless to continue working. And as always, I'm stupid and realized only now. Why am I doing all this? I don't know the answer to this question. Useless work is like building a sandcastle.
