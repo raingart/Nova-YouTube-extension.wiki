@@ -88,7 +88,7 @@ Replaces the clickbait preview specified by the author for one of the images ins
 ### Hide 'Mix' thumbnails
 Hides the playlist of the video that you watched
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-mix-hide">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-mix-hide.png">
 
 ***
 ###### [scroll-to-top]
@@ -365,6 +365,8 @@ Collapse or removes the livechat block from the video page.
 ###### [playlist-duration]
 ### Show Playlist Duration
 Summarizes the total time of available videos in the playlist.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-duration.png">
 
 **Attention** only works with playlists that have an end or are not very large.
 
