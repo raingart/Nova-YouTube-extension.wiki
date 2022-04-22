@@ -111,12 +111,19 @@ Makes sense if your youtube cookie settings are automatically erased. Else use t
 
 **Known bug!**: During the tests, a serious error was discovered. The plugin will reload the page for the changes to take effect. For example, it cycles through page reloads if another plugin or YouTube itself is blocking the desired cookie setting from being changed.
 
-<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/Dark Theme.png">
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/dark-theme.png">
 
 ***
 ###### [shorts-disable]
 ### Disable shorts
-Hides short videos thumbnails from pages. And redirects open links to a page with a standard player.
+Hides short videos thumbnails from pages.
+
+***
+###### [shorts-redirect]
+### Shorts to normal video
+Redirects open links to a page with a standard player.
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/shorts-redirect.png">
 
 ***
 ###### [premiere-hide]
