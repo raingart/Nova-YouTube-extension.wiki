@@ -172,6 +172,7 @@ When you start the tab sets the quality of the video being played. In iframe wor
 Change the speed of video playback with the mouse mouse + keyboard key.
 
 **Known bug!**: If "Default speedup" is not a multiple of "Step"(Rate), then the speed change at the moment of initialization, the speed is equal to the minimum (x0.25)
+**Known bug!**: Does not work in full screen mode.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/rate-wheel.png">
 
@@ -226,6 +227,8 @@ Skip time in seconds when press hotkeys. For example, an advertising insert.
 ###### [volume-wheel]
 ### Volume control
 Allows you to change the volume of the video with the mouse. It works only when the mouse is in the area of ​​the player.
+
+**Known bug!**: Does not work in full screen mode.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/volume-wheel.png" width="740">
 
