@@ -58,7 +58,7 @@ The disadvantages include that the plugins on the settings page are randomly gen
 ### Future
 #### Manifest v3
 Google sent me a message that at the beginning of 2023 disable the ability to update Manifest v2 extensions
-And a little later, he will issue "orders" (some stickers next to the author's name) for everyone who translates all their extensions for Manifest v2. Apparently to encourage the transition.
+And a little later will give "badge" (some stickers next to the author's name) for everyone who translates all their extensions for Manifest v2. Apparently to encourage the transition.
 
 I tried updating Manifest to v3. But not well. I will probably inform all users in the future that I will not be able to publish new versions of the extension. And I will only support the userscript version.
 
