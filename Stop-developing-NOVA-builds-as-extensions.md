@@ -1,6 +1,6 @@
 ### Google in January 2023 will disable the ability to update extensions using Manifest v2.
 #
-I tried updating the manifest to v3. But unsuccessful.
+I tried updating the manifest to v3. But was unsuccessful.
 
 It is likely that **the current version the last one published on the chrome web store.**
 
