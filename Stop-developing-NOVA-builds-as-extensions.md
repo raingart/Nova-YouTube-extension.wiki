@@ -3,6 +3,7 @@
 I tried updating the manifest to v3. But was unsuccessful.
 
 It is likely that **the current version the last one published on the chrome web store.**
+UPD: The extension will be unavailable in the store.
 
 **NOVA development will continue but only the [userscript](https://openuserjs.org/scripts/rainart/Nova_YouTube) version**
 
