@@ -58,13 +58,13 @@ Youtube, because of its "[Filter bubble](https://wikipedia.org/wiki/Filter_bubbl
 **System Load**: Average
 
 ***
-###### [disable-page-sleep]
+###### [disable-player-sleep-mode]
 ### Disable page sleep
 Automatically clicks on "YES" the message "Video paused". To continue playback.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-page-sleep.png" width="400">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-player-sleep-mode.png" width="400">
 </details>
 
 ***
@@ -165,9 +165,24 @@ Redirects open links to a page with a standard player.
 </details>
 
 ***
-###### [premiere-hide]
+###### [premiere-disable]
 ### Hide Premieres
 Hides Premieres videos thumbnails from pages. If you don't care about uncoming videos.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/premiere-disable.png">
+</details>
+
+***
+###### [stream-disable]
+### Hide Premieres
+Hides Premieres videos thumbnails from pages. If you don't care about uncoming videos.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/stream-disable.png">
+</details>
 
 ***
 ## PLAYER SECTION
@@ -184,6 +199,11 @@ Automatically clicks on the "Skip ad" button in the player.
 ###### [player-hotkeys-focused]
 ### Player hotkeys always active
 When pressed on the keyboard, it switches focus from all elements (except text input) to the player itself. Simplifying the use of player hot keys.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-hotkeys-focused.png">
+</details>
 
 **Known bug!**: In the Window OS the operation of hot keys sometimes does not work. This is because of the sharing of focus as a browser tab bar and site container area.
 
@@ -272,6 +292,16 @@ Switches the video player to the width of the screen.
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/theater-mode.png">
 </details>
 
+<details>
+  <summary>Example Cinema mode</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/theater-mode-cinema-mode.png">
+</details>
+
+<details>
+  <summary>Example Full-viewport mode</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-full-viewport-mode.png">
+</details>
+
 ***
 ###### [subtitle-transparent]
 ### Transparent subtitles (captions)
@@ -339,13 +369,13 @@ Show the remaining time inside the player.
 Loop video playback
 
 ***
-###### [video-unblocker]
+###### [video-unblock-region]
 ### Unblock video
 If you see an error 'is not available in your country'. It simply redirects the video to an external [service](hooktube.com). Only works if the video is restricted to more than one country.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-unblocker.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-unblock-region.png">
 </details>
 
 ***
