@@ -488,6 +488,8 @@ Allows you to quickly look at the description. Useful for small screens or long 
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/description-popup.png">
 </details>
 
+Known bug!: View count and upload date block will move to the pop-up sections
+
 ***
 ## SIDEBAR SECTION
 ###### [related-visibility]
