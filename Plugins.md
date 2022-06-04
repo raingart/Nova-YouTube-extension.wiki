@@ -50,7 +50,7 @@ Clear external links from redirects.
 
 ***
 ###### [search-filter]
-### Search Filter
+### Chaneel Filter
 Hides the specified channels on the search page.
 
 Youtube, because of its "[Filter bubble](https://wikipedia.org/wiki/Filter_bubble)", will forever impose on you channels that you were once subscribed to or they "intersect in your interests".
@@ -185,6 +185,26 @@ Hides Premieres videos thumbnails from pages. If you don't care about uncoming v
 </details>
 
 ***
+###### [disable-video-cards]
+### Hide End-Screen info cards
+Does the same as disabled "Show in-video info cards" in https://www.youtube.com/account_playback,
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-video-cards.png">
+</details>
+
+***
+###### [rss-link]
+### Add RSS Feed link
+Add RSS Feed link to channel and playlist.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/rss-link.png">
+</details>
+
+***
 ## PLAYER SECTION
 ###### [ad-skip-button]
 ### Ad Video Skip
@@ -240,8 +260,6 @@ When you start the tab sets the quality of the video being played. In iframe wor
 Change the speed of video playback with the mouse mouse + keyboard key.
 
 **Known bug!**: If "Default speedup" is not a multiple of "Step"(Rate), then the speed change at the moment of initialization, the speed is equal to the minimum (x0.25)
-
-**Known bug!**: Does not work in full screen mode.
 
 <details>
   <summary>Example image</summary>
@@ -301,6 +319,21 @@ Switches the video player to the width of the screen.
   <summary>Example Full-viewport mode</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-full-viewport-mode.png">
 </details>
+
+***
+###### [player-disable-fullscreen-wheel]
+### Disable player scrolling in fullscreen mode
+Disables the button and the ability to scroll down when the player is full screen
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-disable-fullscreen-wheel.png">
+</details>
+
+***
+###### [player-fullscreen-mode]
+### Auto full-screen on playback
+When playing a video, the player switches to full screen mode
 
 ***
 ###### [subtitle-transparent]
