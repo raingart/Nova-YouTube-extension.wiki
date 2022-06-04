@@ -321,13 +321,13 @@ Switches the video player to the width of the screen.
 </details>
 
 ***
-###### [player-disable-fullscreen-wheel]
+###### [player-disable-fullscreen-scroll]
 ### Disable player scrolling in fullscreen mode
 Disables the button and the ability to scroll down when the player is full screen
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-disable-fullscreen-wheel.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-disable-fullscreen-scroll.png">
 </details>
 
 ***
