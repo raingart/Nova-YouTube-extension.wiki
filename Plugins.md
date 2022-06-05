@@ -305,8 +305,11 @@ List of available buttons:
 ### Theater Mode
 Switches the video player to the width of the screen.
 
+Why do you need "Full-viewport mode" if there is a "Redirect to embedded"?
+Answer: because some videos are blocked from viewing in embed.
+
 <details>
-  <summary>Example image</summary>
+  <summary>Example default</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/theater-mode.png">
 </details>
 
