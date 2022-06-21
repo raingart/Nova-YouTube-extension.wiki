@@ -138,18 +138,6 @@ Show the current time of the video on the title. It makes sense if you are liste
 </details>
 
 ***
-###### [dark-theme]
-### Dark Theme
-Makes sense if your youtube cookie settings are automatically erased. Else use the button menu.
-
-**Known bug!**: During the tests, a serious error was discovered. The plugin will reload the page for the changes to take effect. For example, it cycles through page reloads if another plugin or YouTube itself is blocking the desired cookie setting from being changed.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/dark-theme.png">
-</details>
-
-***
 ###### [shorts-disable]
 ### Disable shorts
 Hides short videos thumbnails from pages.
@@ -433,18 +421,6 @@ Stores the last playing time in the tab. On page reload, restoring the last prog
 **Attention** [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
 
 ***
-###### [video-next-autoplay-disable]
-### Disable autoplay next video
-Makes sense if your youtube cookie settings are automatically erased. Else use the button in the player.
-
-**Known bug!**: During the tests, a serious error was discovered. The plugin will reload the page for the changes to take effect. For example, it cycles through page reloads if another plugin or YouTube itself is blocking the desired cookie setting from being changed.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-next-autoplay-disable.png">
-</details>
-
-***
 ## COMMENTS SECTION
 ###### [comments-visibility]
 ### Hide comments
@@ -572,4 +548,17 @@ Allows you to play the playlist in chronological order.
 
 **Caution!** The plugin is technically incorrect implementation. Previous button does not work. Correct rotation of the playlist structure is not available.
 
-**System Load**: Average
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-toggle-autoplay.png">
+</details>
+
+***
+###### [playlist-toggle-autoplay]
+### Playlist autoplay control
+Allows you to disable autoplay for open playlists
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-toggle-autoplay.png">
+</details>
