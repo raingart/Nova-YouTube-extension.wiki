@@ -28,8 +28,6 @@
 
 [Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
 
-[Dark Theme](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#dark-theme)
-
 [Hide 'Mix' thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-mix-hide)
 
 [Disable shorts](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#shorts-disable)
@@ -76,8 +74,6 @@
 
 [Resume playback time state](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resume-playback)
 
-[Disable autoplay next video](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-next-autoplay-disable)
-
 ### COMMENTS SECTION
 
 [Hide comments](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-visibility)
@@ -107,3 +103,5 @@
 [Show Playlist Duration](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-duration)
 
 [Reverse playlist order](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-reverse)
+
+[Playlist autoplay control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-toggle-autoplay)
