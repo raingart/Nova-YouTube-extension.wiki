@@ -37,6 +37,16 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/default-channel-tab.png" width="640">
 </details>
+***
+
+###### [channel-trailer-stop-preload]
+### Stop channel trailer
+Stops downloading and playing tleyers. Better just block them with an ad blocker. Who is watching them?
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/channel-trailer-stop-preload.png" width="640">
+</details>
 
 ***
 ###### [redirect-disable]
