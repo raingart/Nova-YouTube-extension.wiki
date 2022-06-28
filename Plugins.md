@@ -535,6 +535,18 @@ Collapse or removes the related block (vertical video list on the right) from th
 </details>
 
 ***
+###### [sidebar-channel-links-patch]
+### Fix channel links in sidebar 
+By default, the youtube sidebar does not allow you to go to the channel page, but only to the video itself.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/sidebar-channel-links-patch.png">
+</details>
+
+**Attention** The plugin is very fragile. And strongly tied to the current revision of youtube
+
+***
 ###### [livechat-visibility]
 ### Hide livechat
 Collapse or removes the livechat block from the video page.
