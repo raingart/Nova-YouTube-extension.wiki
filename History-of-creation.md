@@ -61,6 +61,7 @@ Google sent me a message that at the beginning of 2023 disable the ability to up
 And a little later will give "badge" (some stickers next to the author's name) for everyone who translates all their extensions for Manifest v2. Apparently to encourage the transition.
 
 I tried updating Manifest to v3. But not well. I will probably inform all users in the future that I will not be able to publish new versions of the extension. And I will only support the userscript version.
+UPD: [Stop developing NOVA builds as extensions](https://github.com/raingart/Nova-YouTube-extension/wiki/Stop-developing-NOVA-builds-as-extensions)
 
 #### Invidious
 Maybe I'll try to make an analogue of Nova for [Invidious](https://yewtu.be). At the moment, apart from a script for redirect from youtube, nothing exists. I may be the pioneer there. Another question is whether someone needs it, I don’t know. Even if I do something, it will be very little functional.
