@@ -555,7 +555,7 @@ Collapse or removes the livechat block from the video page.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/livechat-visibility.png" width="740">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/livechat-visibility.png">
 </details>
 
 ***
