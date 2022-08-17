@@ -189,7 +189,9 @@ Does the same as disabled "Show in-video info cards" in https://www.youtube.com/
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-video-cards.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-video-cards.png" width="740">
+
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-video-cards2.png" width="740">
 </details>
 
 ***
