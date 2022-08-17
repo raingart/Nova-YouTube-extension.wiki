@@ -239,7 +239,7 @@ Fixes the video player in focus while scrolling the page. ([similar plugin](#:~:
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-float-scroll.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-pin-scroll.png">
 </details>
 
 ***
