@@ -553,6 +553,11 @@ By default, the youtube sidebar does not allow you to go to the channel page, bu
 ### Hide livechat
 Collapse or removes the livechat block from the video page.
 
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/livechat-visibility.png" width="740">
+</details>
+
 ***
 ###### [playlist-duration]
 ### Show Playlist Duration
