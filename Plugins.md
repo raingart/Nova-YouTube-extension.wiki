@@ -351,7 +351,7 @@ Changes the subtitle background to transparent.
 ***
 ###### [subtitle-lang]
 ### Subtitles (Сaptions) Language
-Select subtitles language. Works only if video language differs from the browser locale.
+Select subtitles language. Works only if the language on the YouTube site matches the selected one.
 
 **Attention!** If the installed locale differs from the selected one, then it will not work.
 
