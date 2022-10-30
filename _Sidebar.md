@@ -2,11 +2,17 @@
 
 [YouTube logo](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-logo)
 
+[Search filters](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-query)
+
 [Compact header](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-short)
 
 [Header unfixed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-unfixed)
 
 ### OTHER SECTION
+
+[Hide End-Screen info cards]( https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-video-cards)
+
+[Disable miniplayer](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#miniplayer-disable)
 
 [The default tab on the channel page]( https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#channel-default-tab)
 
@@ -16,11 +22,17 @@
 
 [Disable page sleep](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-page-sleep)
 
+[Block thumbnails by title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-title-filter)
+
 [Normalize title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-title-normalize)
 
 [Rating Preview](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-rating)
 
 [Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-clear)
+
+[Thumbnails filtering](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-hide)
+
+[Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-sort)
 
 [Mark watched](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#mark-watched)
 
@@ -49,6 +61,8 @@
 [Replace default indicator (bezel)](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-indicator)
 
 [Video autopause](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#pause-autoplay)
+
+[Stop video preload](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-stop-preload)
 
 [Custom buttons](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-buttons-custom)
 
