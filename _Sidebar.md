@@ -26,8 +26,6 @@
 
 [Normalize title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-title-normalize)
 
-[Rating Preview](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-rating)
-
 [Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-clear)
 
 [Thumbnails filtering](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-hide)
