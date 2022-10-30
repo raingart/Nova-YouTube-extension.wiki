@@ -8,6 +8,16 @@ This page contains a description of the plugins available in the "Nova YouTube�
 Change to a custom YouTube logo link. For example, change the link to a channel that interests you or [subscriptions page](https://www.youtube.com/feed/subscriptions)
 
 ***
+###### [search-query]
+### Search filters
+Overrides the default search options
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/search-query.png" width="740">
+</details>
+
+***
 ###### [header-short]
 ### Compact header
 Makes the header bar short hight.
@@ -29,6 +39,30 @@ Header scrolls with the page. Useful for smaller screens.
 
 ***
 ## OTHER SECTION
+###### [disable-video-cards]
+### Hide End-Screen info cards
+Does the same as disabled "Show in-video info cards" in https://www.youtube.com/account_playback,
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-video-cards.png" width="740">
+
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-video-cards2.png" width="740">
+</details>
+
+**Attention** The plugin has incorporated functionality to hide other useless elements.
+
+***
+###### [miniplayer-disable]
+### Disable miniplayer
+Disables automatic movement of the player when moving to another page
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/miniplayer-disable.png" width="640">
+</details>
+
+***
 ###### [channel-default-tab]
 ### The default tab on the channel page
 By default, the "Home" tab is uninformative and useless. The specified tab will be active when opening users or channel pages.
@@ -37,8 +71,8 @@ By default, the "Home" tab is uninformative and useless. The specified tab will 
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/default-channel-tab.png" width="640">
 </details>
-***
 
+***
 ###### [channel-trailer-stop-preload]
 ### Stop channel trailer
 Stops downloading and playing tleyers. Better just block them with an ad blocker. Who is watching them?
@@ -78,6 +112,11 @@ Automatically clicks on "YES" the message "Video paused". To continue playback.
 </details>
 
 ***
+###### [thumbs-title-filter]
+### Block thumbnails by title
+For example, blocking thumbnails with the word "Unpacking".
+
+***
 ###### [thumbnails-title-normalize]
 ### Normalize title
 Many channels abuse CAPITAL lettersin the videos title.
@@ -105,6 +144,25 @@ Replaces the clickbait preview specified by the author for one of the images ins
 **Attention** not available for premier and live now.
 
 **System Load**: Average
+
+***
+###### [thumbs-hide]
+### Thumbnails filtering
+Блокирование миниатюр по их типу:
+- Hide Shorts (min sec)
+- Hide Premieres
+- Hide Live Streams (Also streamed)
+- Hide 'Mix' thumbnails (recommendation with playlist from already watched)
+
+***
+###### [thumbs-sort]
+### Clear thumbnails
+Add button to sort thumbnails by views. The "sort video button" in some Youtube channels (usually Music channels) has disabled this feature.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbs-sort.png">
+</details>
 
 ***
 ###### [thumbnails-watched]
@@ -180,18 +238,6 @@ Hides Premieres videos thumbnails from pages. If you don't care about uncoming v
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/stream-disable.png">
-</details>
-
-***
-###### [disable-video-cards]
-### Hide End-Screen info cards
-Does the same as disabled "Show in-video info cards" in https://www.youtube.com/account_playback,
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-video-cards.png" width="740">
-
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/disable-video-cards2.png" width="740">
 </details>
 
 ***
@@ -280,6 +326,11 @@ Replaces the default indicator with a custom one.
 ###### [video-autopause]
 ### Video autopause
 Disables autoplay
+
+***
+###### [video-stop-preload]
+### Stop video preload
+Prevent the player from buffering video before playing
 
 ***
 ###### [player-buttons-custom]
@@ -575,8 +626,6 @@ Summarizes the total time of available videos in the playlist.
 ###### [playlist-reverse]
 ### Reverse playlist order
 Allows you to play the playlist in chronological order.
-
-**Caution!** The plugin is technically incorrect implementation. Previous button does not work. Correct rotation of the playlist structure is not available.
 
 <details>
   <summary>Example image</summary>
