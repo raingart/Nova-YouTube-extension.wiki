@@ -414,7 +414,7 @@ Select subtitles language. Works only if the language on the YouTube site matche
 ***
 ###### [time-jump]
 ### Time jump
-Skip time in seconds when press hotkeys. For example, an advertising insert.
+Skip time in seconds when press hotkeys. For example - manual skip the intro or ad inserts.
 
 ***
 ###### [volume-wheel]
