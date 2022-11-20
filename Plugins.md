@@ -556,6 +556,8 @@ Opens a full text video description
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-description-expand.png">
 </details>
 
+System Load: Average
+
 ***
 ###### [description-timestamps-scroll]
 ### Disable timestamps scrolling to player
