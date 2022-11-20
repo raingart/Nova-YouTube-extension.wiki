@@ -547,13 +547,23 @@ _**Correct work may require a personal "YouTube API key"**_
 **System Load**: Average
 
 ***
-###### [video-description-expand]
+###### [description-expand]
 ### Expands video description
 Opens a full text video description
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-description-expand.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/button-no-labels.png">
+</details>
+
+***
+###### [button-no-labels]
+### Compact button labels
+Removes the text in the button to increase the number of displayed buttons.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/button-no-labels.png">
 </details>
 
 **System Load:** Average
