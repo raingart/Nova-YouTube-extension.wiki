@@ -558,7 +558,7 @@ Opens a full text video description
 
 ***
 ###### [button-no-labels]
-### Compact button labels
+### Buttons without labels
 Removes the text in the button to increase the number of displayed buttons.
 
 <details>
