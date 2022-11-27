@@ -138,6 +138,7 @@ Replaces the clickbait preview specified by the author for one of the images ins
 
 <details>
   <summary>Example image</summary>
+
   Before:
 
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear.png" width="640">
