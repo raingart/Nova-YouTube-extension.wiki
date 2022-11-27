@@ -379,18 +379,6 @@ Changes the subtitle background to transparent.
 </details>
 
 ***
-###### [subtitle-lang]
-### Subtitles (Сaptions) Language
-Select subtitles language. Works only if the language on the YouTube site matches the selected one.
-
-**Attention!** If the installed locale differs from the selected one, then it will not work.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/subtitle-lang">
-</details>
-
-***
 ###### [time-jump]
 ### Time jump
 Skip time in seconds when press hotkeys. For example - manual skip the intro or ad inserts.
