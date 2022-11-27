@@ -161,16 +161,6 @@ Replaces the clickbait preview specified by the author for one of the images ins
 - Hide 'Mix' thumbnails (recommendation with playlist from already watched)
 
 ***
-###### [thumbs-sort]
-### Clear thumbnails
-Add button to sort thumbnails by views. The "sort video button" in some Youtube channels (usually Music channels) has disabled this feature.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbs-sort.png">
-</details>
-
-***
 ###### [thumbnails-watched]
 ### Mark watched
 
