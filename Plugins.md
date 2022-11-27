@@ -161,6 +161,15 @@ Replaces the clickbait preview specified by the author for one of the images ins
 - Hide Live Streams (Also streamed)
 - Hide 'Mix' thumbnails (recommendation with playlist from already watched)
 
+
+<details>
+  <summary>Example image</summary>
+
+  Mix:
+
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-mix-hide.png">
+</details>
+
 ***
 ###### [thumbnails-watched]
 ### Mark watched
@@ -170,16 +179,6 @@ Replaces the clickbait preview specified by the author for one of the images ins
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-watched.png">
-</details>
-
-***
-###### [thumbnails-mix-hide]
-### Hide 'Mix' thumbnails
-Hides the playlist of the video that you watched
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-mix-hide.png">
 </details>
 
 ***
