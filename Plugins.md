@@ -161,13 +161,20 @@ Replaces the clickbait preview specified by the author for one of the images ins
 - Hide Live Streams (Also streamed)
 - Hide 'Mix' thumbnails (recommendation with playlist from already watched)
 
+Example images:
+<details>
+  <summary>Mix:</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-mix-hide.png">
+</details>
 
 <details>
-  <summary>Example image</summary>
+  <summary>Premieres:</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/premiere-disable.png">
+</details>
 
-  Mix:
-
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-mix-hide.png">
+<details>
+  <summary>Stream:</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/stream-disable.png">
 </details>
 
 ***
@@ -202,11 +209,6 @@ Show the current time of the video on the title. It makes sense if you are liste
 </details>
 
 ***
-###### [shorts-disable]
-### Disable shorts
-Hides short videos thumbnails from pages.
-
-***
 ###### [shorts-redirect]
 ### Shorts to normal video
 Redirects open links to a page with a standard player.
@@ -214,26 +216,6 @@ Redirects open links to a page with a standard player.
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/shorts-redirect.png">
-</details>
-
-***
-###### [premiere-disable]
-### Hide Premieres
-Hides Premieres videos thumbnails from pages. If you don't care about uncoming videos.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/premiere-disable.png">
-</details>
-
-***
-###### [stream-disable]
-### Hide Premieres
-Hides Premieres videos thumbnails from pages. If you don't care about uncoming videos.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/stream-disable.png">
 </details>
 
 ***
