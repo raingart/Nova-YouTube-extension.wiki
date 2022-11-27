@@ -337,18 +337,19 @@ Switches the video player to the width of the screen.
 Why do you need "Full-viewport mode" if there is a "Redirect to embedded"?
 Answer: because some videos are blocked from viewing in embed.
 
+Example images mode:
 <details>
-  <summary>Example default</summary>
+  <summary>Default:</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/theater-mode.png">
 </details>
 
 <details>
-  <summary>Example Cinema mode</summary>
+  <summary>Cinema:</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/theater-mode-cinema-mode.png">
 </details>
 
 <details>
-  <summary>Example Full-viewport mode</summary>
+  <summary>Full-viewport:</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-full-viewport-mode.png">
 </details>
 
