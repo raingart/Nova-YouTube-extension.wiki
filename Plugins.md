@@ -141,11 +141,11 @@ Replaces the clickbait preview specified by the author for one of the images ins
 
   Before:
 
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear.png" width="640">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear.png" width="">
 
   After:
 
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear2.png" width="640">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/thumbnails-clear2.png" width="">
 </details>
 
 **Attention** not available for premier and live now.
