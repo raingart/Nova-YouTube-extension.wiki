@@ -1,6 +1,6 @@
 This page contains a description of the plugins available in the "Nova YouTube™" extension.
 
-**Attention** information may be outdated and may differ from the current version.
+**Attention** information may be outdated and may differ from the current version!
 
 ## HEADER SECTION
 ###### [page-logo]
