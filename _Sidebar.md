@@ -38,8 +38,6 @@
 
 [Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
 
-[Hide 'Mix' thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-mix-hide)
-
 [Disable shorts](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#shorts-disable)
 
 ### PLAYER SECTION
