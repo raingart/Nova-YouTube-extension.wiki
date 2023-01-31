@@ -40,9 +40,11 @@
 
 [Disable shorts](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#shorts-disable)
 
+[Add RSS feed link](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rss-link)
+
 ### PLAYER SECTION
 
-[Ad Video Skip](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
+[Ad intro skip](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
 
 [Player hotkeys always active](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-hotkeys-focused)
 
@@ -116,4 +118,4 @@
 
 [Reverse playlist order](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-reverse)
 
-[Playlist autoplay control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-toggle-autoplay)
+[Add playlist autoplay control button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-toggle-autoplay)
