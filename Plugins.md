@@ -220,7 +220,7 @@ Redirects open links to a page with a standard player.
 
 ***
 ###### [rss-link]
-### Add RSS Feed link
+### Add RSS feed link
 Add RSS Feed link to channel and playlist.
 
 <details>
@@ -231,7 +231,7 @@ Add RSS Feed link to channel and playlist.
 ***
 ## PLAYER SECTION
 ###### [ad-skip-button]
-### Ad Video Skip
+### Ad intro skip
 Automatically clicks on the "Skip ad" button in the player.
 
 <details>
@@ -624,7 +624,7 @@ Allows you to play the playlist in chronological order.
 
 ***
 ###### [playlist-toggle-autoplay]
-### Playlist autoplay control
+### Add playlist autoplay control button
 Allows you to disable autoplay for open playlists
 
 <details>
