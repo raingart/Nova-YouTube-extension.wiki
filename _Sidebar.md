@@ -36,8 +36,6 @@
 
 [Scroll to top button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scroll-to-top)
 
-[Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
-
 [Disable shorts](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#shorts-disable)
 
 [Add RSS feed link](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rss-link)
@@ -85,6 +83,8 @@
 [Unblock video](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-unblocker)
 
 [Resume playback time state](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resume-playback)
+
+[Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
 
 ### COMMENTS SECTION
 
