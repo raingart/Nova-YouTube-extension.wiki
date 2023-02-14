@@ -199,16 +199,6 @@ Shows the scroll button to the top of the page when lowering it.
 </details>
 
 ***
-###### [page-title-time]
-### Show time in tab title
-Show the current time of the video on the title. It makes sense if you are listening in the background and do not want to switch to the tab to find out how much time is left.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/page-title-time.png">
-</details>
-
-***
 ###### [shorts-redirect]
 ### Shorts to normal video
 Redirects open links to a page with a standard player.
@@ -451,6 +441,16 @@ If you see an error 'is not available in your country'. It simply redirects the 
 Stores the last playing time in the tab. On page reload, restoring the last progress time.
 
 **Attention** [YouTube History](https://myactivity.google.com/activitycontrols/youtube) does the same.
+
+***
+###### [page-title-time]
+### Show time in tab title
+Show the current time of the video on the title. It makes sense if you are listening in the background and do not want to switch to the tab to find out how much time is left.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/page-title-time.png">
+</details>
 
 ***
 ## COMMENTS SECTION
