@@ -219,6 +219,11 @@ Add RSS Feed link to channel and playlist.
 </details>
 
 ***
+###### [embed-show-control-force]
+### Force show control panel in embed
+Forces showing the player control panel in embedded videos.
+
+***
 ## PLAYER SECTION
 ###### [ad-skip-button]
 ### Ad intro skip
@@ -630,4 +635,14 @@ Allows you to disable autoplay for open playlists
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-toggle-autoplay.png">
+</details>
+
+***
+###### [playlist-collapse]
+### Playlist auto-collapse
+Collapses the playlist section on load
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-collapse.png">
 </details>
