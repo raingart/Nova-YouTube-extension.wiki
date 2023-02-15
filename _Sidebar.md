@@ -40,6 +40,8 @@
 
 [Add RSS feed link](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rss-link)
 
+[Force show control panel in embed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#embed-show-control-force)
+
 ### PLAYER SECTION
 
 [Ad intro skip](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
@@ -117,5 +119,7 @@
 [Show Playlist Duration](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-duration)
 
 [Reverse playlist order](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-reverse)
+
+[Playlist auto-collapse](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-collapse)
 
 [Add playlist autoplay control button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-toggle-autoplay)
