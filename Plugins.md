@@ -402,6 +402,15 @@ Shows a miniature player progress bar when the player control panel is hidden.
 </details>
 
 ***
+###### [Player progress bar color]
+### Player progress bar color
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-progress-bar-color.png">
+</details>
+
+***
 ###### [time-remaining]
 ### Remaining Time
 Show the remaining time inside the player.
