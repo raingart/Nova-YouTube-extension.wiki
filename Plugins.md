@@ -219,11 +219,6 @@ Add RSS Feed link to channel and playlist.
 </details>
 
 ***
-###### [embed-show-control-force]
-### Force show control panel in embed
-Forces showing the player control panel in embedded videos.
-
-***
 ## PLAYER SECTION
 ###### [ad-skip-button]
 ### Ad intro skip
@@ -456,6 +451,11 @@ Show the current time of the video on the title. It makes sense if you are liste
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/page-title-time.png">
 </details>
+
+***
+###### [embed-show-control-force]
+### Force show control panel in embed
+Forces showing the player control panel in embedded videos.
 
 ***
 ## COMMENTS SECTION
