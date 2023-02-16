@@ -40,8 +40,6 @@
 
 [Add RSS feed link](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rss-link)
 
-[Force show control panel in embed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#embed-show-control-force)
-
 ### PLAYER SECTION
 
 [Ad intro skip](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
@@ -87,6 +85,8 @@
 [Resume playback time state](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resume-playback)
 
 [Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
+
+[Force show control panel in embed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#embed-show-control-force)
 
 ### COMMENTS SECTION
 
