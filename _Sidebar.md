@@ -74,11 +74,9 @@
 
 [Float player progress bar](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-float-progress-bar)
 
-[Float player progress bar](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-progress-bar-color)
+[Player progress bar color](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-progress-bar-color)
 
 [Remaining Time](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#remaining-time)
-
-[Player progress bar color](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-screenshot)
 
 [Loop playback](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-loop)
 
