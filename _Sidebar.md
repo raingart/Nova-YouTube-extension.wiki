@@ -80,7 +80,9 @@
 
 [Loop playback](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-loop)
 
-[Unblock video](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-unblocker)
+[Try unblock if video not available in your country](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-unblocker)
+
+[Skip warn about inappropriate or offensive content](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-unblock-warn-content)
 
 [Resume playback time state](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resume-playback)
 
