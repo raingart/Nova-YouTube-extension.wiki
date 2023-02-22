@@ -300,6 +300,8 @@ Disables autoplay
 ### Stop video preload
 Prevent the player from buffering video before playing
 
+**Known bug!**: Does not work in google drive. Broken load video.
+
 ***
 ###### [player-buttons-custom]
 ### Custom buttons
@@ -436,12 +438,22 @@ Loop video playback
 
 ***
 ###### [video-unblock-region]
-### Unblock video
+### Try unblock if video not available in your country
 If you see an error 'is not available in your country'. It simply redirects the video to an external [service](hooktube.com). Only works if the video is restricted to more than one country.
 
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-unblock-region.png">
+</details>
+
+***
+###### [video-unblock-warn-content]
+### Skip warn about inappropriate or offensive content
+Bypass 'The following content may contain suicide or self-harm topics.' warn massage.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-unblock-warn-content.png">
 </details>
 
 ***
@@ -580,6 +592,16 @@ Allows you to quickly look at the description. Useful for small screens or long 
 </details>
 
 Known bug!: View count and upload date block will move to the pop-up sections
+
+***
+###### [metadata-hide]
+### Hide metadata
+Cover link to games, movies, etc.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/metadata-hide.png">
+</details>
 
 ***
 ## SIDEBAR SECTION
