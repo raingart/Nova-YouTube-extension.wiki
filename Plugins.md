@@ -373,9 +373,9 @@ Disables the button and the ability to scroll down when the player is full scree
 When playing a video, the player switches to full screen mode
 
 ***
-###### [subtitle-transparent]
-### Transparent subtitles (captions)
-Changes the subtitle background to transparent.
+###### [subtitle-style]
+### Subtitles (captions) style
+Changes the subtitle style.
 
 <details>
   <summary>Example image</summary>
@@ -487,6 +487,16 @@ Show the current time of the video on the title. It makes sense if you are liste
 ###### [embed-show-control-force]
 ### Force show control panel in embed
 Forces showing the player control panel in embedded videos.
+
+***
+###### [player-resize-ratio]
+### Player force resize 16:9
+Fix "Flex player" size for 4:3 video.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-resize-ratio.png" width="740">
+</details>
 
 ***
 ## COMMENTS SECTION
