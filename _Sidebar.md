@@ -4,7 +4,7 @@
 
 [Search filters](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-query)
 
-[Compact header](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-short)
+[Compact header](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-compact)
 
 [Header unfixed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-unfixed)
 
