@@ -259,9 +259,7 @@ Stops playing videos in background tabs when playing in the current tab. Allows 
 ***
 ###### [player-pin-scroll]
 ### Pin player while scrolling
-Fixes the video player in focus while scrolling the page. ([similar plugin](#:~:text=picture-in-picture))
-
-**Known bug!**: Progressbar may not match in docked mode.
+Fixes the video player in focus while scrolling the page.
 
 <details>
   <summary>Example image</summary>
@@ -394,8 +392,6 @@ Or go to the next chapter. If they are marked in the description of the video or
 ###### [volume-wheel]
 ### Volume control
 Allows you to change the volume of the video with the mouse. It works only when the mouse is in the area of ​​the player.
-
-**Known bug!**: Does not work in full screen mode.
 
 <details>
   <summary>Example image</summary>
@@ -605,8 +601,6 @@ Allows you to quickly look at the description. Useful for small screens or long 
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/description-popup.png">
 </details>
 
-Known bug!: View count and upload date block will move to the pop-up sections
-
 ***
 ###### [metadata-hide]
 ### Hide metadata
@@ -675,6 +669,8 @@ Summarizes the total time of available videos in the playlist.
 **Attention** only works with playlists that have an end or are not very large.
 
 **Integration with YT-API**: High
+
+**Known bug!**: Incorrect work with large playlists
 
 ***
 ###### [playlist-reverse]
