@@ -2,6 +2,10 @@ This page contains a description of the plugins available in the "Nova YouTubeâ„
 
 **Attention** information may be outdated and may differ from the current version!
 
+Note:
+- **System Load** - indicates how much the plugin will use hardware resources.
+- **Integration with YT-API** - points to how the plugin is integrated with the internal code of youtube. And, accordingly, it is so "fragile", and depends on the current youtube code revision.
+
 ## HEADER SECTION
 ###### [page-logo]
 ### YouTube logo
