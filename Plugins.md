@@ -229,6 +229,13 @@ Add RSS Feed link to channel and playlist.
 </details>
 
 ***
+###### [scrollbar-hide]
+### Hide scrollbar in watch page
+Hide scrollbar (in watch page).
+And optional allow hide in live-chat.
+
+
+***
 ## PLAYER SECTION
 ###### [ad-skip-button]
 ### Ad intro skip
