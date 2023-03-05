@@ -40,6 +40,8 @@
 
 [Add RSS feed link](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rss-link)
 
+[Hide scrollbar in watch page](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scrollbar-hide)
+
 ### PLAYER SECTION
 
 [Ad intro skip](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
