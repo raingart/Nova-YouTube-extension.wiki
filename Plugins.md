@@ -37,6 +37,8 @@ Header scrolls with the page. Useful for smaller screens.
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-unfixed.png" width="740">
 </details>
 
+**Integration with YT-API**: Average
+
 ***
 ## OTHER SECTION
 ###### [disable-video-cards]
@@ -61,6 +63,8 @@ Disables automatic movement of the player when moving to another page
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/miniplayer-disable.png" width="640">
 </details>
+
+**Integration with YT-API**: High
 
 ***
 ###### [channel-default-tab]
@@ -91,6 +95,8 @@ Youtube, because of its "[Filter bubble](https://wikipedia.org/wiki/Filter_bubbl
 
 **System Load**: Average
 
+**Integration with YT-API**: Average (for mobile)
+
 ***
 ###### [disable-player-sleep-mode]
 ### Disable page sleep
@@ -106,6 +112,8 @@ Automatically clicks on "YES" the message "Video paused". To continue playback.
 ### Block thumbnails by title
 For example, blocking thumbnails with the word "Unpacking".
 
+**Integration with YT-API**: High
+
 ***
 ###### [thumbnails-title-normalize]
 ### Normalize title
@@ -120,6 +128,8 @@ There are two ways to normalize.
 </details>
 
 **System Load**: High
+
+**Integration with YT-API**: Average
 
 ***
 ###### [thumbnails-clear]
@@ -141,6 +151,8 @@ Replaces the clickbait preview specified by the author for one of the images ins
 **Attention** not available for premier and live now.
 
 **System Load**: Average
+
+**Integration with YT-API**: Average
 
 ***
 ###### [thumbs-hide]
@@ -166,6 +178,8 @@ Example images:
   <summary>Stream:</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/stream-disable.png">
 </details>
+
+**Integration with YT-API**: High
 
 ***
 ###### [thumbnails-watched]
@@ -197,6 +211,8 @@ Redirects open links to a page with a standard player.
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/shorts-redirect.png">
 </details>
+
+**Integration with YT-API**: Average
 
 ***
 ###### [rss-link]
@@ -293,13 +309,13 @@ Prevent the player from buffering video before playing
 **Known bug!**: Does not work in google drive. Broken load video.
 
 ***
-###### [player-buttons-custom]
-### Custom buttons
+###### [player-quick-buttons]
+### Custom player buttons
 Possibility to select additional buttons in the player.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-buttons-custom.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-quick-buttons.png">
 </details>
 
 List of available buttons:
@@ -310,6 +326,8 @@ List of available buttons:
 * pop-up player - Open embed player in a new window.
 * rotate - Rotate video.
 * thumbnail - See video thumbnail
+
+**Integration with YT-API**: Average (thumbnail button)
 
 ***
 ###### [theater-mode]
@@ -334,6 +352,8 @@ Example images mode:
   <summary>Full-viewport:</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-full-viewport-mode.png">
 </details>
+
+**Integration with YT-API**: Average (for "Default" mode)
 
 ***
 ###### [player-disable-fullscreen-scroll]
@@ -626,6 +646,8 @@ By default, the youtube sidebar does not allow you to go to the channel page, bu
 
 **Attention** The plugin is very fragile. And strongly tied to the current revision of youtube
 
+**Integration with YT-API**: Сomplete
+
 ***
 ###### [livechat-visibility]
 ### Hide livechat
@@ -648,6 +670,8 @@ Summarizes the total time of available videos in the playlist.
 
 **Attention** only works with playlists that have an end or are not very large.
 
+**Integration with YT-API**: High
+
 ***
 ###### [playlist-reverse]
 ### Reverse playlist order
@@ -662,6 +686,8 @@ Allows you to play the playlist in chronological order.
 ###### [playlist-toggle-autoplay]
 ### Add playlist autoplay control button
 Allows you to disable autoplay for open playlists
+
+**Integration with YT-API**: Complete
 
 <details>
   <summary>Example image</summary>
