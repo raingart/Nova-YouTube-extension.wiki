@@ -127,3 +127,5 @@
 [Add playlist autoplay control button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-toggle-autoplay)
 
 [Playlist auto-collapse](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-collapse)
+
+[Add sort/filter to "Save to playlist" menu](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#save-to-playlist)
