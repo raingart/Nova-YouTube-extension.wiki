@@ -64,7 +64,7 @@
 
 [Theater Mode](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#theater-mode)
 
-[Transparent subtitles (captions)](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#subtitle-transparent)
+[Subtitles (captions) style](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#subtitle-style)
 
 [Time jump](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#time-jump)
 
@@ -89,6 +89,8 @@
 [Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
 
 [Force show control panel in embed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#embed-show-control-force)
+
+[Player force resize 16:9](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resize-ratio)
 
 ### COMMENTS SECTION
 
