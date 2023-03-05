@@ -713,3 +713,13 @@ Collapses the playlist section on load
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-collapse.png">
 </details>
+
+***
+###### [save-to-playlist]
+### Add sort/filter to "Save to playlist" menu
+Add sort/filter to "Save to playlist" menu
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/save-to-playlist.png">
+</details>
