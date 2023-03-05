@@ -18,11 +18,11 @@
 
 [Clear links from redirects](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#redirect-disable)
 
-[Search Filter](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-filter)
+[Block thumbnails by title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-title-filter)
+
+[Blocked channels](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-filter)
 
 [Disable page sleep](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-page-sleep)
-
-[Block thumbnails by title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-title-filter)
 
 [Normalize title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-title-normalize)
 
