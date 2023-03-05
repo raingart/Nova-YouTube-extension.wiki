@@ -22,13 +22,13 @@ Overrides the default search options
 </details>
 
 ***
-###### [header-short]
+###### [header-compact]
 ### Compact header
 Makes the header bar short hight.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-short.png" width="740">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-compact.png" width="740">
 </details>
 
 ***
