@@ -60,7 +60,7 @@
 
 [Stop video preload](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-stop-preload)
 
-[Custom buttons](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-buttons-custom)
+[Custom player buttons](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-quick-buttons)
 
 [Theater Mode](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#theater-mode)
 
