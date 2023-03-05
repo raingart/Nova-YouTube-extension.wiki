@@ -83,18 +83,8 @@ Stops downloading and playing tleyers. Better just block them with an ad blocker
 </details>
 
 ***
-###### [redirect-disable]
-### Clear links from redirects
-Clear external links from redirects.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/redirect-disable.png">
-</details>
-
-***
 ###### [search-filter]
-### Chaneel Filter
+### Blocked channels
 Hides the specified channels on the search page.
 
 Youtube, because of its "[Filter bubble](https://wikipedia.org/wiki/Filter_bubble)", will forever impose on you channels that you were once subscribed to or they "intersect in your interests".
@@ -601,6 +591,16 @@ Cover link to games, movies, etc.
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/metadata-hide.png">
+</details>
+
+***
+###### [redirect-disable]
+### Clear links from redirects
+Clear external links from redirects.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/redirect-disable.png">
 </details>
 
 ***
