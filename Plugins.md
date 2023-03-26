@@ -449,11 +449,6 @@ Show the remaining time inside the player.
 </details>
 
 ***
-###### [player-loop]
-### Loop playback
-Loop video playback
-
-***
 ###### [video-unblock-region]
 ### Try unblock if video not available in your country
 If you see an error 'is not available in your country'. It simply redirects the video to an external [service](hooktube.com). Only works if the video is restricted to more than one country.
@@ -587,13 +582,19 @@ Opens a full text video description
 </details>
 
 ***
-###### [button-no-labels]
-### Buttons without labels
+###### [button]
+### Buttons
+Hiding some buttons
 Removes the text in the button to increase the number of displayed buttons.
 
 <details>
-  <summary>Example image</summary>
+  <summary>Example image (button-no-labels)</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/button-no-labels.png">
+</details>
+
+<details>
+  <summary>Example image (details-buttons)</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/details-buttons.png">
 </details>
 
 **System Load:** Average
@@ -636,6 +637,16 @@ Clear external links from redirects.
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/redirect-disable.png">
+</details>
+
+***
+###### [save-to-playlist]
+### Add sort/filter to "Save to playlist" menu
+Add sort/filter to "Save to playlist" menu
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/save-to-playlist.png">
 </details>
 
 ***
@@ -722,11 +733,11 @@ Collapses the playlist section on load
 </details>
 
 ***
-###### [save-to-playlist]
-### Add sort/filter to "Save to playlist" menu
-Add sort/filter to "Save to playlist" menu
+###### [playlist-extended]
+### Extended playlist length
+Extends the playlist to the entire visible height of the screen
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/save-to-playlist.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-extended.png">
 </details>
