@@ -64,6 +64,8 @@
 
 [Custom player buttons](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-quick-buttons)
 
+[Hide some player buttons/elements](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-hide-elements)
+
 [Theater Mode](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#theater-mode)
 
 [Subtitles (captions) style](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#subtitle-style)
@@ -71,6 +73,10 @@
 [Time jump](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#time-jump)
 
 [Volume control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#volume-wheel)
+
+[Control below the player](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-control-below)
+
+[Force show control panel in embed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#embed-show-control-force)
 
 [Hides the player control panel](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-control-autohide)
 
@@ -80,7 +86,7 @@
 
 [Remaining Time](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#remaining-time)
 
-[Loop playback](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-loop)
+[Show duration on live](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-live-duration)
 
 [Try unblock if video not available in your country](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-unblocker)
 
@@ -89,8 +95,6 @@
 [Resume playback time state](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resume-playback)
 
 [Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
-
-[Force show control panel in embed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#embed-show-control-force)
 
 [Player force resize 16:9](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resize-ratio)
 
@@ -116,6 +120,10 @@
 
 [Description show in popup](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#description-popup)
 
+[Add sort/filter to "Save to playlist" menu](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#save-to-playlist)
+
+[Buttons](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#details-buttons)
+
 ### SIDEBAR SECTION
 
 [Hide related section](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#related-visibility)
@@ -130,4 +138,6 @@
 
 [Playlist auto-collapse](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-collapse)
 
-[Add sort/filter to "Save to playlist" menu](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#save-to-playlist)
+[Extended playlist length](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-extended)
+
+
