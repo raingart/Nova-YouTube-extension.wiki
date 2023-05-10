@@ -49,3 +49,7 @@ The unusual ones are `'data-dependent': { 'another_option_name': true },` - used
 
 ### Available functions inside the '_runtime' function
 An up-to-date complete list can be found in [/plugins/nova-api.js](https://github.com/rainart/Nova-YouTube-extension/blob/master/plugins/nova-api.js)
+
+### Adding to Nova
+For the extension, add the path to the array in the file [/js/plugins.js](https://github.com/raingart/Nova-YouTube-extension/blob/master/js/plugins.js)
+For Userscript add the plugin after `window.nova_plugins = [];`
