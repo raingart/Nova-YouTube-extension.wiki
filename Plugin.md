@@ -2,6 +2,8 @@ To understand the basic functionality, check out [plugin example](https://github
 
 The structure is plain JSON.
 
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/plugin_example.png" width="">
+
 Planig consists of 3 logical parts
 1. description
 2. execution function
