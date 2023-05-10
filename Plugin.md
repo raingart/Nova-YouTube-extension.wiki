@@ -11,7 +11,7 @@ Planig consists of 3 logical parts
 It can be divided into two groups: necessary and optional
 necessary are also divided into two types. Required only for launch, and required for generation on the settings page
 
-minimum required:
+#### minimum required:
 - 'id' - unique identifier. Needed to store information about plugin activation/deactivation. The string type, `-` is used as a word separator.
 - 'run_on_pages' - the name of the url (`location.pathname`) on which the plugin will be launched. Specified with a comma
 - '_runtime' - The function that will be called when the plugin starts. Essentially the `body` of the plugin. The function takes one single argument `user_settings` - a list of all user settings in Object format (key:value).
