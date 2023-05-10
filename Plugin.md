@@ -42,6 +42,7 @@ For example, let's analyze such an object
 - 'type' - an important parameter indicating the type of hero specified in '_tagName'
 In fact, all other additional value keys point to
 `attributes html : its value`
+
 The unusual ones are `'data-dependent': { 'another_option_name': true },` - used to show when activated or specific knowledge it depends on
 
 ### Available functions inside the '_runtime' function
