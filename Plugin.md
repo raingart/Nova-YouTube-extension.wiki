@@ -41,7 +41,7 @@ For example, let's analyze such an object
 - 'label' - the visual name of the option that will be inserted into the 'label' tag next to the element specified in '_tagName'.
 - 'type' - an important parameter indicating the type of hero specified in '_tagName'
 In fact, all other additional value keys point to
-`attributes html : its value`
+`attributes html : value`
 
 The unusual ones are `'data-dependent': { 'another_option_name': true },` - used to show when activated or specific knowledge it depends on
 
