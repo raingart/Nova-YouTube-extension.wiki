@@ -11,7 +11,9 @@ Planig consists of 3 logical parts
 
 ### Description
 It can be divided into two groups: necessary and optional
-necessary are also divided into two types. Required only for launch, and required for generation on the settings page
+necessary are also divided into two types: 
+- Required only for launch
+- Required for generation on the settings page
 
 #### Minimum required:
 - 'id' - unique identifier. Needed to store information about plugin activation/deactivation. The string type, `-` is used as a word separator.
