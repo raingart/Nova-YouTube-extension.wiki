@@ -30,6 +30,9 @@ Options to launch include:
 - 'options' - JSON subgroup with a list of options
 
 ### options
+
+<img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/plugin_example_options.png" width="" alt="options example">
+
 For example, let's analyze such an object
 ```
 'option_name_to_save': {
