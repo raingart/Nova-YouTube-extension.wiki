@@ -1,3 +1,9 @@
+Download the project https://github.com/raingart/Nova-YouTube-extension/archive/refs/heads/master.zip
+
+Only the files in the ./plugins directory are needed. The rest can be deleted
+Use the "Searching Multiple Files" feature in your favorite editor.
+
+
 Three types of strings are used for translation:
 
 1. `'title:ja':`
