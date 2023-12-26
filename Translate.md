@@ -1,6 +1,7 @@
-Download the project https://github.com/raingart/Nova-YouTube-extension/archive/refs/heads/master.zip
+[Download](https://github.com/raingart/Nova-YouTube-extension/archive/refs/heads/master.zip) the project
 
-Only the files in the ./plugins directory are needed. The rest can be deleted
+Only the files in the ./plugins directory are needed. The rest can be deleted.
+
 Use the "Searching Multiple Files" feature in your favorite editor.
 
 
