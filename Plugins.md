@@ -6,6 +6,28 @@ Note:
 - **System Load** - indicates how much the plugin will use hardware resources.
 - **Integration with YT-API** - points to how the plugin is integrated with the internal code of youtube. Displays "fragile", and depends on the current youtube code revision.
 
+#### plugins that should theoretically be compatible with m.youtube:
+* [square-avatars](#square-avatars)
+* [metadata-hide](#metadata-hide)
+* [redirect-disable](#redirect-disable)
+* [search-query](#search-query)
+* [subscriptions-home](#subscriptions-home)
+* [channel-default-tab](#channel-default-tab)
+* [shorts-redirect](#shorts-redirect)
+* [thumbnails-clear](#thumbnails-clear)
+* [thumbnails-title-normalize](#thumbnails-title-normalize)
+* [video-autostop](#video-autostop)
+* [pause-background-tab](#background-tab)
+* [embed-show-control-force](#embed-show-control-force)
+* [player-loop](#player-loop)
+* [video-quality](#video-quality)
+* [player-resize-ratio](#player-resize-ratio)
+* [player-resume-playback](#player-resume-playback)
+* [save-channel-state](#save-channel-state)
+* [video-rate](#video-rate)
+* [sponsor-block](#sponsor-block)
+* [page-title-time](#title-time)
+
 ## HEADER SECTION
 ###### [page-logo]
 ### YouTube logo
