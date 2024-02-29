@@ -2,7 +2,7 @@
 
 Only the files in the `./plugins` directory are needed. The rest can be deleted.
 
-Use the "Searching Multiple Files" feature in your favorite editor.
+Use the "Searching Multiple Files" feature in your favorite code editor.
 
 
 Three types of strings are used for translation:
