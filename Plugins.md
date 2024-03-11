@@ -4,7 +4,7 @@ This page contains a description of the plugins available in the "Nova YouTube�
 
 Note:
 - **System Load** - indicates how much the plugin will use hardware resources.
-- **Integration with YT-API** - points to how the plugin is integrated with the internal code of youtube. Displays "fragile", and depends on the current youtube code revision.
+- **Integration with YT-API** - points to how the plugin is integrated with the internal code of YouTube. Displays "fragile", and depends on the current YouTube code revision.
 
 #### plugins that should theoretically be compatible with m.youtube:
 * [square-avatars](#square-avatars)
@@ -68,7 +68,7 @@ Header scrolls with the page. Useful for smaller screens.
 ***
 ###### [subscriptions-home]
 ### Redirect from home page to subscriptions page
-If "Youtube History" is disabled, [home page](https://www.youtube.com/) becomes useless.
+If "YouTube History" is disabled, [home page](https://www.youtube.com/) becomes useless.
 
 <details>
   <summary>Example image</summary>
@@ -156,7 +156,7 @@ For example, blocking thumbnails with the word "Unpacking".
 Many channels abuse CAPITAL lettersin the videos title.
 There are two ways to normalize.
 1. Via CSS a very fast and easy way. _But it is global (Affects all title). And for example, the abbreviations of the "CPU, GPU" will turn into "Cpu, gpu", which is incorrect._
-2. Parse through regex (regular expression) To skip titile if it uses more than a few words. _This method creates a high load and can slow down the page. But most importantly, sometimes it leads to the fact that after by Youtube shuffle the results of the issuance, the old titles may remain with other videos._
+2. Parse through regex (regular expression) To skip titile if it uses more than a few words. _This method creates a high load and can slow down the page. But most importantly, sometimes it leads to the fact that after by YouTube shuffle the results of the issuance, the old titles may remain with other videos._
 
 <details>
   <summary>Example image</summary>
@@ -193,7 +193,7 @@ Replaces the clickbait preview specified by the author for one of the images ins
 ***
 ###### [thumbs-hide]
 ### Thumbnails filtering
-Блокирование миниатюр по их типу:
+Blocking thumbnails by type:
 - Hide Shorts (min sec)
 - Hide Premieres
 - Hide Live Streams (Also streamed)
@@ -693,20 +693,6 @@ Collapse/removes the related block (vertical video list on the right) from the v
 </details>
 
 ***
-###### [sidebar-thumbs-channel-link-patch]
-### Fix channel links in sidebar
-By default, the youtube sidebar does not allow you to go to the channel page, but only to the video itself.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/sidebar-thumbs-channel-link-patch.png">
-</details>
-
-**Attention** The plugin is very fragile. And strongly tied to the current revision of youtube
-
-**Integration with YT-API**: Сomplete
-
-***
 ###### [livechat-visibility]
 ### Collapse livechat 
 Collapse/removes the livechat block from the video page.
@@ -724,6 +710,30 @@ Extends the playlist to the entire visible height of the screen
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/livechat-toggle-mode.png">
+</details>
+
+***
+###### [sidebar-thumbs-channel-link-patch]
+### Fix channel links in sidebar
+By default, the YouTube sidebar does not allow you to go to the channel page, but only to the video itself.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/sidebar-thumbs-channel-link-patch.png">
+</details>
+
+**Attention** The plugin is very fragile. And strongly tied to the current revision of YouTube
+
+**Integration with YT-API**: Complete
+
+***
+###### [move-to-sidebar]
+### Move to sidebar
+Allows you to move some sections from the sidebar.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/move-to-sidebar.png">
 </details>
 
 ***
