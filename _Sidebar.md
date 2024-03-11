@@ -1,21 +1,3 @@
-### OTHER SECTION
-* [Hide End-Screen info cards]( https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-video-cards)
-* [Disable miniplayer](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#miniplayer-disable)
-* [The default tab on the channel page]( https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#channel-default-tab)
-* [Clear links from redirects](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#redirect-disable)
-* [Block thumbnails by title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-title-filter)
-* [Blocked channels](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-filter)
-* [Disable page sleep](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-page-sleep)
-* [Normalize title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-title-normalize)
-* [Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-clear)
-* [Thumbnails filtering](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-hide)
-* [Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-sort)
-* [Mark watched](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#mark-watched)
-* [Scroll to top button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scroll-to-top)
-* [Disable shorts](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#shorts-disable)
-* [Add RSS feed link](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rss-link)
-* [Hide scrollbar in watch page](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scrollbar-hide)
-
 ### PLAYER SECTION
 * [Ad intro skip](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
 * [Player hotkeys always active](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-hotkeys-focused)
@@ -44,6 +26,29 @@
 * [Resume playback time state](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resume-playback)
 * [Show time in tab title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-title-time)
 * [Player force resize 16:9](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-resize-ratio)
+
+### CONTROL PANEL SECTION
+
+
+### OTHER SECTION
+* [Hide End-Screen info cards]( https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-video-cards)
+* [Disable miniplayer](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#miniplayer-disable)
+* [The default tab on the channel page]( https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#channel-default-tab)
+* [Clear links from redirects](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#redirect-disable)
+* [Block thumbnails by title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-title-filter)
+* [Blocked channels](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-filter)
+* [Disable page sleep](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-page-sleep)
+* [Normalize title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-title-normalize)
+* [Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-clear)
+* [Thumbnails filtering](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-hide)
+* [Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-sort)
+* [Mark watched](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#mark-watched)
+* [Scroll to top button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scroll-to-top)
+* [Disable shorts](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#shorts-disable)
+* [Add RSS feed link](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rss-link)
+* [Hide scrollbar in watch page](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scrollbar-hide)
+
+### THUMBS SECTION
 
 ### COMMENTS SECTION
 * [Hide comments](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-visibility)
