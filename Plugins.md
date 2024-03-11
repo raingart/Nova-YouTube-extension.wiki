@@ -640,6 +640,11 @@ Displays likes via [returnyoutubedislike.com](https://returnyoutubedislike.com/)
 ### Show transcript
 Automatically show video transcript block.
 
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/transcript.png">
+</details>
+
 ***
 ###### [save-to-playlist]
 ### Add sort/filter to "Save to playlist" menu
