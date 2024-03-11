@@ -60,12 +60,19 @@
 * [Add sort/filter to "Save to playlist" menu](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#save-to-playlist)
 * [Buttons](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#details-buttons)
 
+### DETAILS BUTTONS SECTION
+* [Buttons hide](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#details-buttons)
+* [Auto-like](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#auto-likes)
+* [Show dislike count](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#return-dislike)
+* [Show transcript](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#transcript)
+* [Add sort/filter to "Save to playlist" menu](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#save-to-playlist)
+
 ### SIDEBAR SECTION
 * [Collapse related section](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#related-visibility)
 * [Collapse livechat](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#livechat-visibility)
 * ["Live chat" mode instead of "Top chat"](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#livechat-toggle-mode)
 * [Move to sidebar](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#move-to-sidebar)
-* [Fix channel links in sidebar ](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#sidebar-thumbs-channel-link-patch)
+* [Fix channel links in sidebar](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#sidebar-thumbs-channel-link-patch)
 
 ### PLAYLIST SECTION
 * [Collapse playlist](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-collapse)
