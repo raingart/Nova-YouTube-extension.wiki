@@ -68,7 +68,7 @@ Header scrolls with the page. Useful for smaller screens.
 ***
 ###### [subscriptions-home]
 ### Redirect from home page to subscriptions page
-If "Youtube History" is disabled, this page becomes useless.
+If "Youtube History" is disabled, [home page](https://www.youtube.com/) becomes useless.
 
 ***
 ## OTHER SECTION
