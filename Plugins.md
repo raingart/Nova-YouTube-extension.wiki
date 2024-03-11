@@ -684,8 +684,8 @@ Add sort/filter to "Save to playlist" menu
 ***
 ## SIDEBAR SECTION
 ###### [related-visibility]
-### Hide related section
-Collapse or removes the related block (vertical video list on the right) from the video page.
+### Collapse related section
+Collapse/removes the related block (vertical video list on the right) from the video page.
 
 <details>
   <summary>Example image</summary>
@@ -693,13 +693,13 @@ Collapse or removes the related block (vertical video list on the right) from th
 </details>
 
 ***
-###### [sidebar-channel-links-patch]
-### Fix channel links in sidebar 
+###### [sidebar-thumbs-channel-link-patch]
+### Fix channel links in sidebar
 By default, the youtube sidebar does not allow you to go to the channel page, but only to the video itself.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/sidebar-channel-links-patch.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/sidebar-thumbs-channel-link-patch.png">
 </details>
 
 **Attention** The plugin is very fragile. And strongly tied to the current revision of youtube
@@ -708,8 +708,8 @@ By default, the youtube sidebar does not allow you to go to the channel page, bu
 
 ***
 ###### [livechat-visibility]
-### Hide livechat
-Collapse or removes the livechat block from the video page.
+### Collapse livechat 
+Collapse/removes the livechat block from the video page.
 
 <details>
   <summary>Example image</summary>
@@ -717,29 +717,24 @@ Collapse or removes the livechat block from the video page.
 </details>
 
 ***
-###### [playlist-duration]
-### Show Playlist Duration
-Summarizes the total time of available videos in the playlist.
+###### [livechat-toggle-mode]
+### "Livechat" mode instead of "Top chat"
+Extends the playlist to the entire visible height of the screen
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-duration.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-extended.png">
 </details>
 
-**Attention** only works with playlists that have an end or are not very large.
-
-**Integration with YT-API**: High
-
-**Known bug!**: Incorrect work with large playlists
-
 ***
-###### [playlist-reverse]
-### Reverse playlist order
-Allows you to play the playlist in chronological order.
+## PLAYLIST SECTION
+###### [playlist-collapse]
+### Collapse playlist
+Collapses the playlist section on load
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-toggle-autoplay.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-collapse.png">
 </details>
 
 ***
@@ -755,18 +750,34 @@ Allows you to disable autoplay for open playlists
 </details>
 
 ***
-###### [playlist-collapse]
-### Playlist auto-collapse
-Collapses the playlist section on load
+###### [playlist-reverse]
+### Add playlist reverse order button 
+Allows you to play the playlist in chronological order.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-collapse.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-reverse.png">
 </details>
 
 ***
+###### [playlist-duration]
+### Show playlist duration
+Summarizes the total time of available videos in the playlist.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-duration.png">
+</details>
+
+**Attention** only works with playlists that have an end or are not very large.
+
+**Integration with YT-API**: High
+
+**Known bug!**: Incorrect work with large playlists
+
+***
 ###### [playlist-extended]
-### Extended playlist length
+### Playlist extended section
 Extends the playlist to the entire visible height of the screen
 
 <details>
