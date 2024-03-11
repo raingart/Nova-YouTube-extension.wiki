@@ -66,6 +66,11 @@ Header scrolls with the page. Useful for smaller screens.
 **Integration with YT-API**: Average
 
 ***
+###### [subscriptions-home]
+### Redirect from home page to subscriptions page
+If "Youtube History" is disabled, this page becomes useless.
+
+***
 ## OTHER SECTION
 ###### [disable-video-cards]
 ### Hide End-Screen info cards
