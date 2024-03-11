@@ -723,7 +723,7 @@ Extends the playlist to the entire visible height of the screen
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-extended.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/livechat-toggle-mode.png">
 </details>
 
 ***
