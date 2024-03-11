@@ -57,8 +57,6 @@
 * [Expands video description](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-description-expand)
 * [Disable timestamps scrolling to player](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#description-timestamps-scroll)
 * [Description show in popup](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#description-popup)
-* [Add sort/filter to "Save to playlist" menu](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#save-to-playlist)
-* [Buttons](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#details-buttons)
 
 ### DETAILS BUTTONS SECTION
 * [Buttons hide](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#details-buttons)
