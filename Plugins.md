@@ -567,24 +567,6 @@ Opens a full text video description
 </details>
 
 ***
-###### [button]
-### Buttons
-Hiding some buttons
-Removes the text in the button to increase the number of displayed buttons.
-
-<details>
-  <summary>Example image (details-buttons)</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/details-buttons.png">
-</details>
-
-<details>
-  <summary>Example image (details_button_no_labels)</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/details_button_no_labels.png">
-</details>
-
-**System Load:** Average
-
-***
 ###### [description-timestamps-scroll]
 ### Disable timestamps scrolling to player
 When you click on links with time markers on the video page, you will no longer scroll to the player. Useful for example when selecting music in playlist.
@@ -625,9 +607,43 @@ Clear external links from redirects.
 </details>
 
 ***
+## DETAILS BUTTONS SECTION
+###### [details-buttons]
+### Buttons hide
+Hide some buttons under the player.
+Removes the text in the button to increase the number of displayed buttons.
+
+<details>
+  <summary>Example image (details-buttons)</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/details-buttons.png">
+</details>
+
+<details>
+  <summary>Example image (details_button_no_labels)</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/details_button_no_labels.png">
+</details>
+
+**System Load:** Average
+
+***
+###### [auto-likes]
+### Auto-like
+Automatically like videos at viewing threshold.
+
+***
+###### [return-dislike]
+### Show dislike count
+Displays likes via [returnyoutubedislike.com](https://returnyoutubedislike.com/).
+
+***
+###### [transcript]
+### Show transcript
+Automatically show video transcript block.
+
+***
 ###### [save-to-playlist]
 ### Add sort/filter to "Save to playlist" menu
-Add sort/filter to "Save to playlist" menu
+Add sort/filter to "Save to playlist" menu.
 
 <details>
   <summary>Example image</summary>
