@@ -1,10 +1,3 @@
-### HEADER SECTION
-* [YouTube logo](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-logo)
-* [Search filters](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-query)
-* [Compact header](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-compact)
-* [Header unfixed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-unfixed)
-* [Redirect from home page to subscriptions page](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#subscriptions-home)
-
 ### OTHER SECTION
 * [Hide End-Screen info cards]( https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-video-cards)
 * [Disable miniplayer](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#miniplayer-disable)
@@ -80,3 +73,10 @@
 * [Add playlist reverse order button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-reverse)
 * [Show playlist duration](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-duration)
 * [Playlist extended section](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-extended)
+
+### HEADER SECTION
+* [YouTube logo](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#page-logo)
+* [Search filters](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-query)
+* [Compact header](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-compact)
+* [Header unfixed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-unfixed)
+* [Redirect from home page to subscriptions page](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#subscriptions-home)
