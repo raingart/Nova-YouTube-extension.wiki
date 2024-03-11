@@ -68,10 +68,15 @@
 * [Buttons](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#details-buttons)
 
 ### SIDEBAR SECTION
-* [Hide related section](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#related-visibility)
-* [Hide livechat](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#livechat-visibility)
-* [Show Playlist Duration](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-duration)
-* [Reverse playlist order](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-reverse)
+* [Collapse related section](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#related-visibility)
+* [Collapse livechat](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#livechat-visibility)
+* [Move to sidebar](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#move-to-sidebar)
+* [Fix channel links in sidebar ](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#sidebar-thumbs-channel-link-patch)
+
+### PLAYLIST SECTION
+* [Collapse playlist](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-collapse)
+* ["Live chat" mode instead of "Top chat"](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#livechat-toggle-mode)
 * [Add playlist autoplay control button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-toggle-autoplay)
-* [Playlist auto-collapse](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-collapse)
-* [Extended playlist length](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-extended)
+* [Add playlist reverse order button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-reverse)
+* [Show playlist duration](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-duration)
+* [Playlist extended section](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#playlist-extended)
