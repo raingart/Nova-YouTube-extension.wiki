@@ -488,7 +488,7 @@ Fix "Flex player" size for 4:3 video.
 ***
 ## COMMENTS SECTION
 ###### [comments-visibility]
-### Hide comments
+### Collapse comments section
 Disable/hide the comment block from the video page.
 
 <details>
@@ -497,13 +497,13 @@ Disable/hide the comment block from the video page.
 </details>
 
 ***
-###### [comments-expand]
-### Expand comments
-Auto click to "Read more" on comment. "Expand view reply" - show comments to a comment.
+###### [comments-popup]
+### Comments section in popup
+Allows you to quickly look at the comments without losing focus on the video ([similar plugin](#player-pin-scroll)), and without wasting time scrolling
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-expand.png" width="740">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-popup.png">
 </details>
 
 ***
@@ -517,6 +517,16 @@ Adds a popup with a table of comments that can be sorted (click on table header)
 </details>
 
 ***
+###### [comments-expand]
+### Expand comments
+Auto click to "Read more" on comment. "Expand view reply" - show comments to a comment.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-expand.png" width="740">
+</details>
+
+***
 ###### [square-avatars]
 ### Square avatars
 Replaces round avatars with square ones
@@ -524,16 +534,6 @@ Replaces round avatars with square ones
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/square-avatars.png">
-</details>
-
-***
-###### [comments-popup]
-### Comments show in popup
-Allows you to quickly look at the comments without losing focus on the video ([similar plugin](#player-pin-scroll)), and without wasting time scrolling
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-popup.png">
 </details>
 
 ***
