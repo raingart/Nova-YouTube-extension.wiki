@@ -51,7 +51,6 @@
 * [Comments sort](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-sort)
 * [Square avatars](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#square-avatars)
 * [Comments show in popup](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-popup)
-* []()
 
 ### DETAILS SECTION
 * [Description section in popup](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#description-popup)
@@ -62,7 +61,6 @@
 * [Hide metadata](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#metadata-hide)
 * [Clear links from redirect](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#redirect-disable)
 * [Disable scroll to top on click timestamps](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#description-timestamps-scroll)
-
 * <del>[Expands video description](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-description-expand)</del>
 
 ### DETAILS BUTTONS SECTION
