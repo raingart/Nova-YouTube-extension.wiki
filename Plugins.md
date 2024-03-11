@@ -28,54 +28,7 @@ Note:
 * [sponsor-block](#sponsor-block)
 * [page-title-time](#title-time)
 
-## HEADER SECTION
-###### [page-logo]
-### YouTube logo
-Change to a custom YouTube logo link. For example, change the link to a channel that interests you or [subscriptions page](https://www.youtube.com/feed/subscriptions)
 
-***
-###### [search-query]
-### Search filters
-Overrides the default search options
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/search-query.png" width="740">
-</details>
-
-***
-###### [header-compact]
-### Compact header
-Makes the header bar short hight.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-compact.png" width="740">
-</details>
-
-***
-###### [header-unfixed]
-### Header unfixed
-Header scrolls with the page. Useful for smaller screens.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-unfixed.png" width="740">
-</details>
-
-**Integration with YT-API**: Average
-
-***
-###### [subscriptions-home]
-### Redirect from home page to subscriptions page
-If "YouTube History" is disabled, [home page](https://www.youtube.com/) becomes useless.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/subscriptions-home.png" width="">
-</details>
-
-***
 ## OTHER SECTION
 ###### [disable-video-cards]
 ### Hide End-Screen info cards
@@ -793,4 +746,52 @@ Extends the playlist to the entire visible height of the screen
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/playlist-extended.png">
+</details>
+
+***
+## HEADER SECTION
+###### [page-logo]
+### YouTube logo
+Change to a custom YouTube logo link. For example, change the link to a channel that interests you or [subscriptions page](https://www.youtube.com/feed/subscriptions)
+
+***
+###### [search-query]
+### Search filters
+Overrides the default search options
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/search-query.png" width="740">
+</details>
+
+***
+###### [header-compact]
+### Compact header
+Makes the header bar short hight.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-compact.png" width="740">
+</details>
+
+***
+###### [header-unfixed]
+### Header unfixed
+Header scrolls with the page. Useful for smaller screens.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-unfixed.png" width="740">
+</details>
+
+**Integration with YT-API**: Average
+
+***
+###### [subscriptions-home]
+### Redirect from home page to subscriptions page
+If "YouTube History" is disabled, [home page](https://www.youtube.com/) becomes useless.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/subscriptions-home.png" width="">
 </details>
