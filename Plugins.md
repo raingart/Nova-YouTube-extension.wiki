@@ -70,6 +70,11 @@ Header scrolls with the page. Useful for smaller screens.
 ### Redirect from home page to subscriptions page
 If "Youtube History" is disabled, [home page](https://www.youtube.com/) becomes useless.
 
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/subscriptions-home.png" width="">
+</details>
+
 ***
 ## OTHER SECTION
 ###### [disable-video-cards]
