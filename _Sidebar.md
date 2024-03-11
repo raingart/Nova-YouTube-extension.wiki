@@ -3,6 +3,7 @@
 * [Search filters](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-query)
 * [Compact header](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-compact)
 * [Header unfixed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#header-unfixed)
+* [Redirect from home page to subscriptions page](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#subscriptions-home)
 
 ### OTHER SECTION
 * [Hide End-Screen info cards]( https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#disable-video-cards)
