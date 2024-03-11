@@ -538,6 +538,26 @@ Allows you to quickly look at the comments without losing focus on the video ([s
 
 ***
 ## DETAILS SECTION
+###### [description-popup]
+### Description section in popup
+Allows you to quickly look at the description. Useful for small screens or long text descriptions.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/description-popup.png">
+</details>
+
+***
+###### [video-title-hashtag]
+### Title hashtag
+Changing the hashtag display style in title video.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-title-hashtag.png">
+</details>
+
+***
 ###### [channel-videos-count]
 ### Show channel videos count
 Displays the number of all uploaded videos by the channel.
@@ -568,24 +588,14 @@ _**Correct work may require a personal "YouTube API key"**_
 </details>
 
 ***
-###### [description-timestamps-scroll]
-### Disable timestamps scrolling to player
-When you click on links with time markers on the video page, you will no longer scroll to the player. Useful for example when selecting music in playlist.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/description-timestamps-scroll.png">
-</details>
+###### [video-date-format]
+### Date format display
+Shows the publication date of the video.
 
 ***
-###### [description-popup]
-### Description show in popup
-Allows you to quickly look at the description. Useful for small screens or long text descriptions.
-
-<details>
-  <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/description-popup.png">
-</details>
+###### [ad-state]
+### Show Ads info
+Shows the number of integrated advertisements in the video timeline.
 
 ***
 ###### [metadata-hide]
@@ -605,6 +615,16 @@ Clear external links from redirects.
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/redirect-disable.png">
+</details>
+
+***
+###### [description-timestamps-scroll]
+### Disable scroll to top on click timestamps
+When you click on links with time markers on the video page, you will no longer scroll to the player. Useful for example when selecting music in playlist.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/description-timestamps-scroll.png">
 </details>
 
 ***
