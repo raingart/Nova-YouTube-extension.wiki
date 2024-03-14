@@ -599,6 +599,8 @@ Shows the publication date of the video.
 ### Show Ads info
 Shows the number of integrated advertisements in the video timeline.
 
+**Integration with YT-API**: Complete
+
 ***
 ###### [metadata-hide]
 ### Hide metadata
