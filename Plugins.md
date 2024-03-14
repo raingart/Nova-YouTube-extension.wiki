@@ -435,13 +435,15 @@ Show the remaining time inside the player.
 
 ***
 ###### [video-unblock-region]
-### Try unblock if video not available in your country
+### Redirect video not available in your country
 If you see an error 'is not available in your country'. It simply redirects the video to an external [service](hooktube.com). Only works if the video is restricted to more than one country.
 
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-unblock-region.png">
 </details>
+
+**Integration with YT-API**: middle
 
 ***
 ###### [video-unblock-warn-content]
