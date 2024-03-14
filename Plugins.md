@@ -518,6 +518,8 @@ Adds a popup with a table of comments that can be sorted (click on table header)
 
 **Known bug!**: When enabled [Comments section in popup](#comments-popup) the button may not appear
 
+**System Load**: Average
+
 ***
 ###### [comments-expand]
 ### Expand comments
