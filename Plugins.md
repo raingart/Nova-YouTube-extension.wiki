@@ -485,6 +485,8 @@ Fix "Flex player" size for 4:3 video.
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/player-resize-ratio.png" width="740">
 </details>
 
+**Integration with YT-API**: Low
+
 ***
 ## COMMENTS SECTION
 ###### [comments-visibility]
