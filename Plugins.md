@@ -576,8 +576,6 @@ _**Correct work may require a personal "YouTube API key"**_
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/channel-videos-count_wrong_order.png">
 </details>
 
-**System Load**: Average
-
 ***
 ###### <del>[description-expand]</del>
 ### <del>Expands video description</del>
