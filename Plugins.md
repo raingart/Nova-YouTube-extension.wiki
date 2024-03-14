@@ -516,6 +516,8 @@ Adds a popup with a table of comments that can be sorted (click on table header)
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-sort.png" width="740">
 </details>
 
+**Known bug!**: When enabled [Comments section in popup](#comments-popup) the button may not appear
+
 ***
 ###### [comments-expand]
 ### Expand comments
