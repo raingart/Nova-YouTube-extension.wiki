@@ -646,8 +646,6 @@ Removes the text in the button to increase the number of displayed buttons.
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/details_button_no_labels.png">
 </details>
 
-**System Load:** Average
-
 ***
 ###### [auto-likes]
 ### Auto-like
