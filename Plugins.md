@@ -637,14 +637,14 @@ When you click on links with time markers on the video page, you will no longer 
 
 ***
 ## DETAILS BUTTONS SECTION
-###### [details-buttons]
+###### [details-buttons-visibility]
 ### Buttons hide
 Hide some buttons under the player.
 Removes the text in the button to increase the number of displayed buttons.
 
 <details>
   <summary>Example image (details-buttons)</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/details-buttons.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/details-buttons-visibility.png">
 </details>
 
 <details>
