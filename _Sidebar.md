@@ -66,10 +66,10 @@
 * [Hide metadata](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#metadata-hide)
 * [Clear links from redirect](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#redirect-disable)
 * [Disable scroll to top on click timestamps](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#description-timestamps-scroll)
-* <del>[Expands video description](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-description-expand)</del>
+* [Expands video description](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-description-expand)
 
 ### DETAILS BUTTONS SECTION
-* [Buttons hide](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#details-buttons)
+* [Buttons hide-visibility](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#details-buttons-visibility)
 * [Auto-like](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#auto-likes)
 * [Show dislike count](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#return-dislike)
 * [Show transcript](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#transcript)
