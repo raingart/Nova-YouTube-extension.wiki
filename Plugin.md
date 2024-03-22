@@ -4,7 +4,7 @@ The structure is plain JSON.
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/plugin_example.png" width="" alt="plugin example">
 
-Plugin consists of 3 logical parts
+A plugin consists of 3 logical parts
 1. description
 2. execution function
 3. list of settings options
