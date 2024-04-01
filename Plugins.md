@@ -583,9 +583,9 @@ _**Correct work may require a personal "YouTube API key"**_
 </details>
 
 ***
-###### <del>[description-expand]</del>
-### <del>Expands video description</del>
-<del>Opens a full text video description</del>
+###### [description-expand]
+### Expands video description
+Opens a full text video description
 
 
 <details>
