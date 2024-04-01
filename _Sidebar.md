@@ -49,6 +49,15 @@
 * [Hide scrollbar in watch page](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scrollbar-hide)
 
 ### THUMBS SECTION
+* [Blocked channels](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#search-filter)
+* [Block thumbnails by title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-title-filter)
+* [Thumbnails filter](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-hide)
+* [Decapitalize thumbnails title](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbnails-title-normalize)
+* [Mark watched thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-watched)
+* [Thumbnails preview image](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-clear)
+* [Add "Watch Later" button on thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-watch-later)
+* [Add "Not Interested" button on thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-not-interested)
+* [Show titles original language](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-title-lang)
 
 ### COMMENTS SECTION
 * [Hide comments](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-visibility)
