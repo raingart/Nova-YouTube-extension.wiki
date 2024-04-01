@@ -489,8 +489,68 @@ Fix "Flex player" size for 4:3 video.
 
 **Integration with YT-API**: Low
 
+
+***
+## THUMBS SECTION
+
+###### [search-filter]
+### Blocked channels
+Blocks specified channels on the search page.
+
+***
+###### [thumbs-title-filter]
+### Block thumbnails by title
+Hides video thumbnails by title.
+
+***
+###### [thumbs-hide]
+### Thumbnails filter
+* Hide Shorts
+* Min duration in sec (for regular video)
+* Hide Premieres/Upcoming
+* Hide Live now streams
+* Hide 'Mix' thumbnails
+* Hide watched
+
+***
+###### [thumbnails-title-normalize]
+### Decapitalize thumbnails title
+Limits the number of clickbait capital words in the title. Also shows the full length of the title.
+
+***
+###### [thumbs-watched]
+### Mark watched thumbnails
+Adds a frame for watched thumbnails.
+
+***
+###### [thumbs-clear]
+### Thumbnails preview image
+Removes the clickbait preview image at a specified moment (beginning, end, middle) in the video.
+
+***
+###### [thumbs-watch-later]
+### Add "Watch Later" button on thumbnails (for feed page)
+Adds shortcuts to the button that is in the dropdown menu.
+
+***
+###### [thumbs-not-interested]
+### Add "Not Interested" button on thumbnails
+Adds shortcuts to the button that is in the dropdown menu.
+
+***
+###### [thumbs-grid-count]
+### Thumbnails count in row
+Modifies the number of thumbnails displayed. Should change their size.
+
+***
+###### [thumbs-title-lang]
+### Show titles original language 
+Somehow YouTube translates some title thumbnails from the original title into the interface language. What causes confusion is when the language in the video is different from the title.
+
+
 ***
 ## COMMENTS SECTION
+
 ###### [comments-visibility]
 ### Collapse comments section
 Disable/hide the comment block from the video page.
@@ -546,6 +606,7 @@ Replaces round avatars with square ones
 
 ***
 ## DETAILS SECTION
+
 ###### [description-popup]
 ### Description section in popup
 Allows you to quickly look at the description. Useful for small screens or long text descriptions.
@@ -599,12 +660,13 @@ Opens a full text video description
 Shows the publication date of the video.
 
 ***
+<del>
 ###### [ad-state]
 ### Show Ads info
 Shows the number of integrated advertisements in the video timeline.
 
 **Integration with YT-API**: Complete
-
+</del>
 ***
 ###### [metadata-hide]
 ### Hide metadata
@@ -637,6 +699,7 @@ When you click on links with time markers on the video page, you will no longer 
 
 ***
 ## DETAILS BUTTONS SECTION
+
 ###### [details-buttons-visibility]
 ### Buttons hide
 Hide some buttons under the player.
@@ -684,6 +747,7 @@ Add sort/filter to "Save to playlist" menu.
 
 ***
 ## SIDEBAR SECTION
+
 ###### [related-visibility]
 ### Collapse related section
 Collapse/removes the related block (vertical video list on the right) from the video page.
@@ -739,6 +803,7 @@ Allows you to move some sections from the sidebar.
 
 ***
 ## PLAYLIST SECTION
+
 ###### [playlist-collapse]
 ### Collapse playlist
 Collapses the playlist section on load
@@ -798,6 +863,7 @@ Extends the playlist to the entire visible height of the screen
 
 ***
 ## HEADER SECTION
+
 ###### [page-logo]
 ### YouTube logo
 Change to a custom YouTube logo link. For example, change the link to a channel that interests you or [subscriptions page](https://www.youtube.com/feed/subscriptions)
