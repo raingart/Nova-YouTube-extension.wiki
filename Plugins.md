@@ -182,6 +182,16 @@ Example images:
 </details>
 
 ***
+###### [channel-play-all]
+### Add "Play All" button
+Adds a link to all uploaded videos of the channel. Duplicate `Play All` links on the `/featured` page.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/channel-play-all.png" width="740">
+</details>
+
+***
 ###### [scroll-to-top]
 ### Scroll to top button
 Shows the scroll button to the top of the page when lowering it.
