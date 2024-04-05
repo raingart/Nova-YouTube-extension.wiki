@@ -43,6 +43,7 @@
 * [Thumbnails filtering](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-hide)
 * [Clear thumbnails](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#thumbs-sort)
 * [Mark watched](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#mark-watched)
+* [Add "Play All" button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#channel-play-all)
 * [Scroll to top button](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#scroll-to-top)
 * [Disable shorts](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#shorts-disable)
 * [Add RSS feed link](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rss-link)
