@@ -1,4 +1,4 @@
-To understand the basic functionality, check out [plugin example](https://github.com/rainart/Nova-YouTube-extension/blob/master/plugins/plugin_example.js)
+To understand the basic functionality, check out [plugin example](https://github.com/raingart/Nova-YouTube-extension/blob/master/plugins/plugin_example.js)
 
 The structure is plain JSON.
 
