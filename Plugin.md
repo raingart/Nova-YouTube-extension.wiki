@@ -16,18 +16,18 @@ necessary are also divided into two types:
 - Required for generation on the settings page
 
 #### Minimum required:
-- 'id' - unique identifier. Needed to store information about plugin activation/deactivation. The string type, `-` is used as a word separator.
-- 'run_on_pages' - the name of the url (`location.pathname`) on which the plugin will be launched. Specified with a comma.
-- '_runtime' - The function that will be called when the plugin starts. Essentially the "code to be executed" of the plugin. The function takes one single argument `user_settings` - a list of all user settings in JSON/Object format (key:value).
+- `id` - unique identifier. Needed to store information about plugin activation/deactivation. The string type, `-` is used as a word separator.
+- `run_on_pages` - the name of the url (`location.pathname`) on which the plugin will be launched. Specified with a comma.
+- `_runtime` - The function that will be called when the plugin starts. Essentially the "code to be executed" of the plugin. The function takes one single argument `user_settings` - a list of all user settings in JSON/Object format (key:value).
 
 Options to launch include:
-- restart_on_location_change - Indicates that the `_runtime` function should be restarted every time the url (`location.pathname`) changes. Provided that the new url matches those specified in `run_on_pages`
+- `restart_on_location_change` - Indicates that the `_runtime` function should be restarted every time the url (`location.pathname`) changes. Provided that the new url matches those specified in `run_on_pages`
 
 #### To optional for generation in settings page:
-- 'title' - plugin name (on one line)
-- 'section' - logical group in which the plugin will be displayed
-- 'desc' - tooltip when hovering over plugin (html `title` tag)
-- 'options' - JSON subgroup with a list of options
+- `title` - plugin name (on one line)
+- `section` - logical group in which the plugin will be displayed
+- `desc` - tooltip when hovering over plugin (html `title` tag)
+- `options` - JSON subgroup with a list of options
 
 ### Options
 
