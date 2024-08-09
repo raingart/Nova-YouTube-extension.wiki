@@ -29,7 +29,7 @@ Options to launch include:
 - 'desc' - tooltip when hovering over plugin (html `title` tag)
 - 'options' - JSON subgroup with a list of options
 
-### options
+### Options
 
 <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/plugin_example_options.png" width="" alt="options example">
 
@@ -50,7 +50,7 @@ For example, let's analyze such an object
 In fact, all other additional value keys point to
 `attributes html : value`
 
-The unusual ones are `'data-dependent': { 'another_option_name': true },` - used to show when activated or specific knowledge it depends on
+The unusual ones are `'data-dependent': { 'another_option_name': true },` used to show when activated or specific knowledge it depends on
 
 ### Available functions inside the '_runtime' function
 An up-to-date complete list can be found in [/plugins/nova-api.js](https://github.com/rainart/Nova-YouTube-extension/blob/master/plugins/nova-api.js)
