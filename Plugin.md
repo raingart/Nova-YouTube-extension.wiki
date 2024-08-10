@@ -53,7 +53,7 @@ In fact, all other additional value keys point to
 The unusual ones are `'data-dependent': { 'another_option_name': true },` used to show when activated or specific knowledge it depends on
 
 ### Available functions inside the '_runtime' function
-An up-to-date complete list can be found in [/plugins/nova-api.js](https://github.com/raingart/Nova-YouTube-extension/blob/master/plugins/nova-api.js)
+An up-to-date complete list can be found in [/plugins/common.js](https://github.com/raingart/Nova-YouTube-extension/blob/master/plugins/common.js)
 
 ### Adding to Nova
 For the extension, add the path to the array in the file [/js/plugins.js](https://github.com/raingart/Nova-YouTube-extension/blob/master/js/plugins.js)
