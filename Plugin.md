@@ -50,6 +50,30 @@ For example, let's analyze such an object
 In fact, all other additional value keys point to
 `attributes html : value`
 
+#### Radio
+
+The value stored in the `name` key represents the key, while the corresponding value is defined in the `value` key. The main key should be unique, so you need to append some text to it. One radio button should have `checked: true` to be selected by default.
+
+```js
+      my_value_1: {
+         _tagName: 'input',
+         label: 'My First Label',
+         type: 'radio',
+         name: `my_value`,
+         value: `true`,
+         checked: true,
+      },
+      my_value_2: {
+         _tagName: 'input',
+         label: 'My Second Label',
+         type: 'radio',
+         name: `my_value`,
+         value: `false`,
+      },
+```
+
+#### Rules
+
 The unusual ones are `'data-dependent': { 'another_option_name': true },` used to show when activated or specific knowledge it depends on
 
 ### Available functions inside the '_runtime' function
