@@ -327,7 +327,7 @@ Prevent the player from buffering video before playing.
 ***
 ###### [embed-popup]
 ### Open small embedded in Pop-ups
-Sometimes the only way to see something in a video is to open it in the Pop-up.
+Sometimes the only way to view something in a video is to open it in a pop-up window.
 
 <details>
   <summary>Example image</summary>
