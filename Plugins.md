@@ -331,7 +331,7 @@ Sometimes the only way to view something in a video is to open it in a pop-up wi
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/embed-popup1.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/embed-popup.png">
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/embed-popup2.png">
 </details>
 
