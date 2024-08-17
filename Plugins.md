@@ -303,7 +303,7 @@ Replaces the default indicator with a custom one.
 ***
 ###### [video-autopause]
 ### Video autopause
-Disables autoplay
+Disables autoplay. There is little that compares to the chirping of cicadas, he singing of birds and the screams of crazy bloggers who have not yet discovered the volume normalization function!
 
 - `Apply to video type` - allows you to limit the application only to the "embed" player
 - `Apply if URL references a comment` - why buffering a video if the link leads to a specific comment?
