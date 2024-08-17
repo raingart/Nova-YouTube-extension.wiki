@@ -306,9 +306,13 @@ Replaces the default indicator with a custom one.
 Disables autoplay
 
 ***
-###### [video-stop-preload]
+###### [video-autostop]
 ### Stop video preload
-Prevent the player from buffering video before playing
+Prevent the player from buffering video before playing.
+
+- `Apply to video type` - allows you to limit the application only to the "embed" player
+- `Display preview thumbnail on video` - there is a bug that shows a black screen black-screen, if this bothers you, you can replace it with a video preview image
+- `Apply if URL has link to comment` - why buffering a video if the link leads to a specific comment?
 
 **Known bug!**: Does not work in google drive. Broken load video.
 
