@@ -325,6 +325,18 @@ Prevent the player from buffering video before playing.
 **Known bug!**: Does not work in google drive. Broken load video.
 
 ***
+###### [embed-popup]
+### Open small embedded in Pop-ups
+Sometimes the only way to see something in a video is to open it in the Pop-up.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/embed-popup.png">
+</details>
+
+- `If the width iframe is smaller` - embed width at which the Pop-up will open. If control buttons are visible on the player panel, this is at least not bad.
+
+***
 ###### [player-quick-buttons]
 ### Custom player buttons
 Possibility to select additional buttons in the player.
