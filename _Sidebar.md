@@ -1,7 +1,7 @@
 ### PLAYER SECTION
 * [Ad intro skip](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#ad-skip-button)
 * [Player hotkeys always active](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-hotkeys-focused)
-* [Pauses playing videos in other tabs](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#pause-background-tab)
+* +[Pauses playing videos in other tabs](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#pause-background-tab)
 * [Pin player while scrolling](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-float-scroll)
 * [Video quality](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-quality)
 * [Playback speed control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rate-wheel)
