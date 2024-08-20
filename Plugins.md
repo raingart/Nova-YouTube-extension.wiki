@@ -263,7 +263,7 @@ Works in other browser instances, except for Incognito mode and some embeds.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/pause-background-tabpng">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/pause-background-tab.png">
 </details>
 
 ***
@@ -283,7 +283,7 @@ Reassigns video quality during playback.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-quality.png" style="float:left">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-quality.png">
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-quality2.png">
 </details>
 
