@@ -256,7 +256,15 @@ When pressed on the keyboard, it switches focus from all elements (except text i
 ***
 ###### [pause-background-tab]
 ### Pauses playing videos in other tabs
-Stops playing videos in background tabs when playing in the current tab. Allows you to play only one instance of the video. Works in other browser instances too, Except Incognoio Mode.
+Stops video playback in background tabs while playing in the active tab. 
+This way, only one instance of the video is played. 
+
+Works in other browser instances, except for Incognito mode and some embeds.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/pause-background-tabpng">
+</details>
 
 ***
 ###### [player-pin-scroll]
