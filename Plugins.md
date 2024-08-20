@@ -279,11 +279,12 @@ Fixes the video player in focus while scrolling the page.
 ***
 ###### [video-quality]
 ### Video quality
-When you start the tab sets the quality of the video being played. In iframe works on a different principle than on YouTube pages.
+Reassigns video quality during playback.
 
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-quality.png">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-quality2.png">
 </details>
 
 ***
