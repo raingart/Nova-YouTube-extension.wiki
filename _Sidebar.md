@@ -14,7 +14,7 @@
 * [Theater Mode](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#theater-mode)
 * [Subtitles (captions) style](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#subtitle-style)
 * [Time jump](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#time-jump)
-* [Volume control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#volume-wheel)
+* [Volume](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-volume)
 * [Control below the player](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-control-below)
 * [Force show control panel in embed](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#embed-show-control-force)
 * [Hides the player control panel](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-control-autohide)
