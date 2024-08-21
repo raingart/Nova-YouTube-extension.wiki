@@ -3,7 +3,7 @@
 * [Player hotkeys always active](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-hotkeys-focused)
 * +[Pauses playing videos in other tabs](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#pause-background-tab)
 * [Pin player while scrolling](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-float-scroll)
-* [Video quality](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-quality)
+* +[Video quality](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-quality)
 * [Playback speed control](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#rate-wheel)
 * [Replace default indicator (bezel)](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#player-indicator)
 * +[Video autopause](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#video-autopause)
