@@ -287,6 +287,11 @@ Reassigns video quality during playback.
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-quality2.png">
 </details>
 
+- `Use Premium bitrate` - Available only to those who subscribe to "Youtube premium". Due to the lack of an available API for selection, an unreliable macro is used to emulate mouse clicks.
+- `Save manually selected` - add detector that, when changing the video quality, checks if the focus is on the player settings button and transfers the new one to the `default` variable. Only the current session of the tab is distributed.
+- `For Music (in playlists)` - is no point in high quality video for listening to a music playlist in the background.
+- `On Full-screen` - Allows you to set higher quality for full-screen playback or lower quality if you have "specific tastes"
+
 ***
 ###### [rate-wheel]
 ### Playback speed control
