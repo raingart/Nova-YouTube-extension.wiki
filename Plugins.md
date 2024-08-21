@@ -430,14 +430,18 @@ Skip time in seconds when press hotkeys. For example - manual skip the intro or 
 Or go to the next chapter. If they are marked in the description of the video or the first comment
 
 ***
-###### [volume-wheel]
+###### [video-volume]
 ### Volume control
-Allows you to change the volume of the video with the mouse. It works only when the mouse is in the area of ​​the player.
+Allows you to change the volume.
+Mouse control works only when the mouse is in the area of ​​the player.
+Keyboard hotkeys everywhere except input elements.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/volume-wheel.png" width="740">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-volume.png" width="740">
 </details>
+
+- `Default level` - startup level.
 
 ***
 ###### [player-control-autohide]
