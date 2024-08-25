@@ -438,10 +438,14 @@ Keyboard hotkeys everywhere except input elements.
 
 <details>
   <summary>Example image</summary>
-  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-volume.png" width="740">
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/video-volume.png">
 </details>
 
-- `Default level` - startup level.
+- `Default level` - startup level
+- `Hotkey` - hotkey options
+- `Hotkey allow above 100%` - allows you to use hotkeys to enhance the sound. Helps if the video is too quiet. But this method distorts the sound due to overloading the audio level, so I recommend first trying another option `Disable loudness normalization`
+- `Not keep muted state` - by default YouTube will save mute state and level globally for all next videos
+- `Disable loudness normalization` - to prevent the video from being too loud, YouTube can selectively (for a some video) apply a double volume level to normalize the volume. Separately for the player itself and for the video itself. But sometimes it interferes by drowning out the volume level. This parameter synchronizes equalization for both volume types. Allowing you to (not always) increase (not decrease!) the volume without distortion.
 
 ***
 ###### [player-control-autohide]
