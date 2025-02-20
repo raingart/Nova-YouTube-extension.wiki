@@ -612,9 +612,9 @@ Somehow YouTube translates some title thumbnails from the original title into th
 ### Collapse comments section
 Disable/hide the comment block from the video page.
 
-   *   **comments_visibility_mode:** Controls how the comments section is handled.
-       *   **collapse:** The comments section is collapsed by default and can be expanded by the user.
-       *   **remove:** The comments section is completely removed from the page.
+*   **comments_visibility_mode:** Controls how the comments section is handled.
+*   **collapse:** The comments section is collapsed by default and can be expanded by the user.
+*   **remove:** The comments section is completely removed from the page.
 
 <details>
   <summary>Example image</summary>
@@ -659,13 +659,13 @@ Adds a popup with a table of comments that can be sorted (click on table header)
 Auto click to "Read more" on comment. "Expand view reply" - show comments to a comment.
 
 *   **comments_expand_mode:**  Sets how comments are expanded.
-    *   **always:** Comments are expanded automatically.
-    *   **on hover:** Comments expand when the mouse hovers over them.
-    *   **disable:** Comments are not automatically expanded.
+*   **always:** Comments are expanded automatically.
+*   **on hover:** Comments expand when the mouse hovers over them.
+*   **disable:** Comments are not automatically expanded.
 *   **comments_view_reply:** Sets how comment replies are expanded.
-    *   **always:** Replies are expanded automatically.
-    *   **on hover:** Replies expand when the mouse hovers over them.
-    *   **disable:** Replies are not automatically expanded.
+*   **always:** Replies are expanded automatically.
+*   **on hover:** Replies expand when the mouse hovers over them.
+*   **disable:** Replies are not automatically expanded.
 
 <details>
   <summary>Example image</summary>
@@ -676,8 +676,7 @@ Auto click to "Read more" on comment. "Expand view reply" - show comments to a c
 ###### [square-avatars]
 ### Square avatars
 Replaces round avatars with square ones.
-
-This plugin has no configurable options. It makes all user avatars (not only in comments) on YouTube square.
+It makes all user avatars (not only in comments) on YouTube square.
 
 <details>
   <summary>Example image</summary>
@@ -948,10 +947,20 @@ Extends the playlist to the entire visible height of the screen
 ### YouTube logo
 Change to a custom YouTube logo link. For example, change the link to a channel that interests you or [subscriptions page](https://www.youtube.com/feed/subscriptions)
 
+*   **URL:**  The URL to which the YouTube logo should link.  This should be a valid URL.
+
+<details>
+  <summary>Example image</summary>
+  <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/page-logo.png" width="740">
+</details>
+
 ***
 ###### [search-query]
 ### Search filters
-Overrides the default search options
+Overrides the default search options.
+
+*   **Sort by:**  Allows you to sort search results by relevance, upload date, view count, or rating.
+*   **Upload date:**  Allows you to filter search results by upload date (last hour, today, this week, this month, this year).
 
 <details>
   <summary>Example image</summary>
@@ -961,7 +970,9 @@ Overrides the default search options
 ***
 ###### [header-compact]
 ### Compact header
-Makes the header bar short hight.
+Makes the YouTube header more compact (short) by reducing its `headerHeight`.
+
+It includes some compatibility fixes for other plugins like "[#player-indicator](#player-indicator)" and "[#theater-mode](#theater-mode)".
 
 <details>
   <summary>Example image</summary>
@@ -973,6 +984,9 @@ Makes the header bar short hight.
 ### Header unfixed
 Header scrolls with the page. Useful for smaller screens.
 
+*   **Scroll after header:** If enabled, the page will scroll down slightly after the header becomes unfixed. This is useful on smaller screens where the header might cover some content when it's not sticky.
+*   **Hotkey toggle:** Allows you to toggle the "unfixed" state of the header using a hotkey.  Select the desired hotkey from the dropdown.
+
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/header-unfixed.png" width="740">
@@ -983,6 +997,7 @@ Header scrolls with the page. Useful for smaller screens.
 ***
 ###### [subscriptions-home]
 ### Redirect from home page to subscriptions page
+It automatically redirects you from the YouTube home page to your subscriptions page.
 If "YouTube History" is disabled, [home page](https://www.youtube.com/) becomes useless.
 
 <details>
