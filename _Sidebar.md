@@ -66,7 +66,7 @@
 * [Expand comments](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-expand)
 * [Comments sort](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-sort)
 * [Square avatars](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#square-avatars)
-* [Comments show in popup](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-popup)
+* [Dropdown comments section](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#comments-dropdown)
 
 ### DETAILS SECTION
 * [Description section in popup](https://github.com/raingart/Nova-YouTube-extension/wiki/plugins#description-popup)
