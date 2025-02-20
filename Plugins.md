@@ -612,15 +612,22 @@ Somehow YouTube translates some title thumbnails from the original title into th
 ### Collapse comments section
 Disable/hide the comment block from the video page.
 
+   *   **comments_visibility_mode:** Controls how the comments section is handled.
+       *   **collapse:** The comments section is collapsed by default and can be expanded by the user.
+       *   **remove:** The comments section is completely removed from the page.
+
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-visibility.png" width="740">
 </details>
 
 ***
-###### [comments-popup]
-### Comments section in popup
+###### [comments-dropdown]
+### Dropdown comments section
 Allows you to quickly look at the comments without losing focus on the video ([similar plugin](#player-pin-scroll)), and without wasting time scrolling
+
+*   **_comments_dropdown_width:_** Sets the width of the dropdown comments section as a percentage of the screen width.
+*   **comments_dropdown_hide_textarea:** Hides the comment input textarea in the dropdown.
 
 <details>
   <summary>Example image</summary>
@@ -631,6 +638,11 @@ Allows you to quickly look at the comments without losing focus on the video ([s
 ###### [comments-sort]
 ### Comments sort
 Adds a popup with a table of comments that can be sorted (click on table header). Default sorted by likes.
+
+*   **comments_sort_clear_emoji:**  Removes emoji characters from comments.
+*   **comments_sort_min_words:**  Filters out comments with fewer words than the specified minimum.  Set to 0 to disable.
+*   **comments_sort_max:** The maximum number of comments to retrieve. 0 to disable.
+*   **comments_sort_blocklist:** A list of words or usernames to block from appearing in the comments. Separate entries with commas, semicolons, or new lines.  Usernames should start with "@".
 
 <details>
   <summary>Example image</summary>
@@ -646,6 +658,15 @@ Adds a popup with a table of comments that can be sorted (click on table header)
 ### Expand comments
 Auto click to "Read more" on comment. "Expand view reply" - show comments to a comment.
 
+*   **comments_expand_mode:**  Sets how comments are expanded.
+    *   **always:** Comments are expanded automatically.
+    *   **on hover:** Comments expand when the mouse hovers over them.
+    *   **disable:** Comments are not automatically expanded.
+*   **comments_view_reply:** Sets how comment replies are expanded.
+    *   **always:** Replies are expanded automatically.
+    *   **on hover:** Replies expand when the mouse hovers over them.
+    *   **disable:** Replies are not automatically expanded.
+
 <details>
   <summary>Example image</summary>
   <img src="https://raw.githubusercontent.com/raingart/Nova-YouTube-extension/gh-pages/wiki_images/comments-expand.png" width="740">
@@ -654,7 +675,9 @@ Auto click to "Read more" on comment. "Expand view reply" - show comments to a c
 ***
 ###### [square-avatars]
 ### Square avatars
-Replaces round avatars with square ones
+Replaces round avatars with square ones.
+
+This plugin has no configurable options. It makes all user avatars (not only in comments) on YouTube square.
 
 <details>
   <summary>Example image</summary>
