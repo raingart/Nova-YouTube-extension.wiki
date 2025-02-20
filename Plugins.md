@@ -972,7 +972,7 @@ Overrides the default search options.
 ### Compact header
 Makes the YouTube header more compact (short) by reducing its `headerHeight`.
 
-It includes some compatibility fixes for other plugins like "[#player-indicator](#player-indicator)" and "[#theater-mode](#theater-mode)".
+It includes some compatibility fixes for other plugins like "[player-indicator](#player-indicator)" and "[theater-mode](#theater-mode)".
 
 <details>
   <summary>Example image</summary>
