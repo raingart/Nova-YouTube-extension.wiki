@@ -658,14 +658,14 @@ Adds a popup with a table of comments that can be sorted (click on table header)
 ### Expand comments
 Auto click to "Read more" on comment. "Expand view reply" - show comments to a comment.
 
-*   **comments_expand_mode:**  Sets how comments are expanded.
-*   **always:** Comments are expanded automatically.
-*   **on hover:** Comments expand when the mouse hovers over them.
-*   **disable:** Comments are not automatically expanded.
-*   **comments_view_reply:** Sets how comment replies are expanded.
-*   **always:** Replies are expanded automatically.
-*   **on hover:** Replies expand when the mouse hovers over them.
-*   **disable:** Replies are not automatically expanded.
+   *   **comments_expand_mode:**  Sets how comments are expanded.
+       *   **always:** Comments are expanded automatically.
+       *   **on hover:** Comments expand when the mouse hovers over them.
+       *   **disable:** Comments are not automatically expanded.
+   *   **comments_view_reply:** Sets how comment replies are expanded.
+       *   **always:** Replies are expanded automatically.
+       *   **on hover:** Replies expand when the mouse hovers over them.
+       *   **disable:** Replies are not automatically expanded.
 
 <details>
   <summary>Example image</summary>
