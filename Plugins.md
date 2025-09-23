@@ -675,8 +675,7 @@ Auto click to "Read more" on comment. "Expand view reply" - show comments to a c
 ***
 ###### [square-avatars]
 ### Square avatars
-Replaces round avatars with square ones.
-It makes all user avatars (not only in comments) on YouTube square.
+Makes all round user avatars on YouTube square
 
 <details>
   <summary>Example image</summary>
